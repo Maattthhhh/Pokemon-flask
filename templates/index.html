@@ -1,11 +1,21 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpg" sizes="16x16" href="static/pokeball.jpg">
+    <script src="{{ url_for('static', filename='pokemon_dictionary.js') }}"></script>
+
     <style>
-        @import url('http://fonts.cdnfonts.com/css/pokemon-solid');
-        body{
+        @import url('https://fonts.cdnfonts.com/css/pokemon-solid');
+
+        body {
             text-align: center;
+            background-color: powderblue;
         }
-        .letter{
+
+        .letter {
             font-family: 'Pokemon Solid', sans-serif;
             display: inline-block;
             letter-spacing: 5px;
@@ -13,49 +23,58 @@
             color: #ffcb05;
             text-shadow: -3px 0 black, 0 3px black, 3px 0 black, 0 -3px black;
         }
-        .letter.active{
+
+        .letter.active {
             transform: scale(1.5) rotate(20deg);
         }
-        h1{
+
+        h1 {
             display: inline-block;
             margin: 0 0 5px 0;
             line-height: 1;
             vertical-align: middle;
         }
+
         img {
             display: inline-block;
             height: 100px;
             width: 100px;
         }
+
         #myImage {
             display: inline-block;
             margin-left: auto;
             margin-right: auto;
             box-shadow: #fff 4px 4px 0 0, #000 4px 4px 0 1px;
             text-shadow: -3px 0 black, 0 3px black, 3px 0 black, 0 -3px black;
-        }   
-        #bach:hover{
+            max-width: 100%;
+            max-height: 100%;
+        }
+
+        #bach:hover {
             animation-name: bosch;
             animation-duration: 1.2s;
             animation-timing-function: linear;
             animation-iteration-count: infinite;
             filter: brightness(100%);
         }
-        @keyframes bosch{
-            0%{
+
+        @keyframes bosch {
+            0% {
                 transform: rotate(0deg);
             }
-            100%{
+            100% {
                 transform: rotate(360deg);
             }
         }
+
         .vastolorde {
             appearance: button;
-            background-color:red;
+            background-color: red;
             background-image: none;
             border: 1px solid #000;
             border-radius: 4px;
-            box-shadow: #fff 4px 4px 0 0,#000 4px 4px 0 1px;
+            box-shadow: #fff 4px 4px 0 0, #000 4px 4px 0 1px;
             box-sizing: border-box;
             color: #fff;
             cursor: pointer;
@@ -75,7 +94,7 @@
             -webkit-user-select: none;
             vertical-align: middle;
             white-space: nowrap;
-            }
+        }
 
         .vastolorde:active {
             box-shadow: rgba(0, 0, 0, .125) 0 3px 5px inset;
@@ -88,10 +107,11 @@
         }
 
         @media (min-width: 768px) {
-        .vastolorde {
-            padding: 12px 50px;
+            .vastolorde {
+                padding: 12px 50px;
+            }
         }
-        }
+
         #pokedex, #nihongo, #niponjin, #abilities {
             position: absolute;
             right: 5%;
@@ -104,25 +124,29 @@
             letter-spacing: 1px;
             line-height: 1.4;
         }
+
         #nihongo {
             top: calc(15% + 18px);
             font-size: 20px;
-            transform: translateY(-48px)
+            transform: translateY(-48px);
         }
+
         #niponjin {
             top: calc(20% + 18px);
             font-size: 20px;
-            transform: translateY(-48px)
+            transform: translateY(-48px);
         }
+
         #pokedex {
             top: calc(20% + 80px);
-            height: 200px;         
+            height: 200px;
             overflow-y: auto;
             font-size: 17px;
             transform: translateY(-48px);
             flex-grow: 1;
             align-self: stretch;
         }
+
         #abilities {
             top: calc(20% + 280px);
             height: 180px;
@@ -130,6 +154,7 @@
             font-size: 17px;
             transform: translateY(-48px);
         }
+
         #pokemonInfo {
             font-family: 'Pokemon Solid', sans-serif;
             display: inline-block;
@@ -138,19 +163,12 @@
             color: #ffcb05;
             text-shadow: -1.5px 0 black, 0 1.5px black, 1.5px 0 black, 0 -1.5px black;
         }
+
         .container {
             text-align: center;
             position: relative;
         }
-        #myImage {
-            display: inline-block;
-            margin-left: auto;
-            margin-right: auto;
-            box-shadow: #fff 4px 4px 0 0, #000 4px 4px 0 1px;
-            text-shadow: -3px 0 black, 0 3px black, 3px 0 black, 0 -3px black;
-            max-width: 100%;
-            max-height: 100%;
-        }
+
         .selectyourversion {
             font-family: 'Pokemon Solid', sans-serif;
             position: absolute;
@@ -161,15 +179,14 @@
             align-items: stretch;
             gap: 10px;
         }
+
         .selectyourversion button {
             font-family: 'Pokemon Solid', sans-serif;
             padding: 10px 20px;
             border: 2px solid #000;
             cursor: pointer;
         }
-        body {
-            background-color: powderblue;
-        }
+
         body.bursted {
             background-image: url('static/bubbly.jpg');
             background-repeat: no-repeat;
@@ -177,10 +194,11 @@
             background-size: cover;
             background-attachment: fixed;
         }
-        .takeshi{
+
+        .takeshi {
             position: fixed;
             bottom: 1px;
-            right: -25px; 
+            right: -25px;
             width: 500px;
             height: 500px;
             box-sizing: border-box;
@@ -192,127 +210,270 @@
             border: none;
             background-color: transparent;
         }
+
         #castImage {
             position: absolute;
             bottom: 0;
-            right: -2in; 
-            width: 115%; 
-            max-height: 250%; 
-            object-fit: contain; 
+            right: -2in;
+            width: 115%;
+            max-height: 250%;
+            object-fit: contain;
             margin: 0;
             display: none;
         }
+
         #art-credit {
             display: none;
             position: fixed;
-            bottom: 5px;
+            bottom: 70px;
             left: 10px;
             font-size: 0.85rem;
-            z-index: 10;
+            z-index: 1;
+            pointer-events: none;
+            opacity: 0.7;
+        }
+
+        .pokemon-history-content {
+            position: relative;
+            width: 450px;
+            margin-top: 40px;
+            margin-left: 0;
+            padding: 20px;
+            background-color: #3498DB;
+            color: white;
+            border-radius: 16px;
+            box-sizing: border-box;
+            box-shadow: #000 4px 4px 0 1px;
+            font-family: "Comic Sans MS", "Comic Sans", cursive;
+            z-index: 100;
+        }
+
+        .pokemon-history-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .pokemon-history-header h2 {
+            margin: 0;
+        }
+
+        #pokemon-history-toggle {
+            font-size: 20px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            padding: 5px 12px;
+        }
+
+        #pokemon-history {
+            padding-left: 20px;
+        }
+
+        .nasa-download-btn {
+            position: fixed;
+            top: 25px;
+            left: 25px;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            width: 50px;
+            height: 50px;
+            border: none;
+            border-radius: 50px;
+            background-color: #212121;
+            color: white;
+            cursor: pointer;
+            overflow: hidden;
+            transition: width 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .nasa-download-btn .sign {
+            min-width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .nasa-download-btn .text {
+            white-space: nowrap;
+            font-size: 14px;
+            font-weight: 600;
+            opacity: 0;
+            transition: opacity 0.2s ease;
+        }
+
+        .nasa-download-btn:hover {
+            width: 160px;
+            border-radius: 50px;
+        }
+
+        .nasa-download-btn:hover .text {
+            opacity: 1;
         }
     </style>
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="icon" type="image/jpg" sizes="16x16" href="static/pokeball.jpg">
-        <script src="{{ url_for('static', filename='pokemon_dictionary.js') }}"></script>
-    </head>
-        <img src="static/pokeball.jpg" id="bach">
-        <h1>Pokémon!</h1>
-        <br>
-        <br>
-        <div>
-            <a href="https://maattthhhh.github.io/Tracking-ISS/tracking_iss.html"><img id="myImage" src="static/pikachu.gif" style="width:300px; height: 300px"></a>
-        </div>
-        <div id="pokemonInfo"></div>
-        <p id="nihongo"></p>
-        <br>
-        <p id="niponjin"></p>
-        <div id="pokedex">
-            {{ cleaned_text }}
-        </div>
-        <div id="abilities"></div>
-        <div id="sizeSelector" class="selectyourversion">
-            <button id="prevSize" style="background-color: #4a5568;">Silver</button>
-            <button id="presSize" style="background-color: #a7d8de;">Crystal</button>
-            <button id="nextSize" style="background-color: #ffd700;">Gold</button>
-        </div>
-        <button onclick="gary()" class="vastolorde">Generate Random Pokémon!</button>
-        <script>
-            let intervalId;
-            function gary(){
-                const AD = Math.ceil(Math.random()*150);
-                const myPokemon = mapping[AD];
-                const digimon = [
-                    "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/silver/" + AD + ".png",
-                    "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/crystal/" + AD + ".png",
-                    "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/gold/" + AD + ".png"
-                ]
-                const maincast = [
-                    { src: 'static/ash.png', title: 'Ash Ketchum' },
-                    { src: 'static/misty.png', title: 'Misty' },
-                    { src: 'static/brock.png', title: 'Brock' },
-                    { src: 'static/jessie.png', title: 'Jessie' },
-                    { src: 'static/james.png', title: 'James' },
-                    { src: 'static/gary.png', title: 'Gary Oak' },
-                    { src: 'static/delia.png', title: 'Delia Ketchum' },
-                    { src: 'static/joy.png', title: 'Nurse Joy' },
-                    { src: 'static/jenny.png', title: 'Officer Jenny' },
-                    { src: 'static/oak.png', title: 'Professor Oak' }
-                ];
-                var avatar = document.querySelector(".selectyourversion");
-                var brock = document.getElementById("myImage");
-                let misty = 0
-                while (misty < 150){
-                    brock.src = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/crystal/"+AD+".png";
-                    misty++;
-                }
-                var xhr = new XMLHttpRequest();
-                xhr.onreadystatechange = function() {
-                    if (xhr.readyState == 4 && xhr.status == 200) {
-                        var response = JSON.parse(xhr.responseText);
-                        document.getElementById("pokedex").innerHTML = "<p>" + response.cleaned_text + "</p><br>";
-                        document.getElementById('abilities').innerHTML = "Abilities: " + "<br>" + response.abilities.map(a => a.charAt(0).toUpperCase() + a.slice(1)).join(', ');
-                    }
-                }
-                xhr.open('GET', '/get_pokemon?pokemonName=' + myPokemon, true);
-                xhr.send();
+</head>
 
-                checkPokemon(myPokemon)
-                document.getElementById("prevSize").onclick = function() {
-                    clearInterval(intervalId);
-                    brock.src = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/silver/" + AD + ".png";
-                };
-                document.getElementById("presSize").onclick = function() {
-                    clearInterval(intervalId);
-                    brock.src = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/crystal/" + AD + ".png";
-                };
-                document.getElementById("nextSize").onclick = function() {
-                    clearInterval(intervalId);
-                    brock.src = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/gold/" + AD + ".png";
-                };
+<body id="sugimori" style="background-color:powderblue;">
+
+    <img src="static/pokeball.jpg" id="bach">
+    <h1>Pokémon!</h1>
+
+    <br>
+    <br>
+
+    <div>
+        <a href="https://maattthhhh.github.io/Tracking-ISS/tracking_iss.html">
+            <img id="myImage" src="static/pikachu.gif" style="width:300px; height:300px">
+        </a>
+    </div>
+
+    <div id="pokemonInfo"></div>
+    <p id="nihongo"></p>
+    <br>
+    <p id="niponjin"></p>
+
+    <div id="pokedex">
+        {{ cleaned_text }}
+    </div>
+
+    <div id="abilities"></div>
+
+    <div id="sizeSelector" class="selectyourversion">
+        <button id="prevSize" style="background-color: #4a5568;">Silver</button>
+        <button id="presSize" style="background-color: #a7d8de;">Crystal</button>
+        <button id="nextSize" style="background-color: #ffd700;">Gold</button>
+    </div>
+
+    <button onclick="gary()" class="vastolorde">Generate Random Pokémon!</button>
+
+    <div class="pokemon-history-content">
+        <div class="pokemon-history-header">
+            <h2>Pokémon History</h2>
+            <button id="pokemon-history-toggle">▼</button>
+        </div>
+
+        <div id="pokemon-history-list">
+            <select id="pokemon-history">
+                <option value="">Select a saved Pokémon</option>
+            </select>
+            <div id="pokemon-record"></div>
+        </div>
+    </div>
+
+    <button id="syncPokemon" class="nasa-download-btn" type="button">
+        <div class="sign">
+            <svg
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                height="20"
+                width="20"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46A7.93 7.93 0 0 0 20 12c0-4.42-3.58-8-8-8zm-6 8c0-1.01.25-1.97.7-2.8L5.24 7.74A7.93 7.93 0 0 0 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3c-3.31 0-6-2.69-6-6z"/>
+            </svg>
+        </div>
+        <div class="text">Sync Pokémon</div>
+    </button>
+
+    <script>
+        let intervalId;
+
+        function gary() {
+            const AD = Math.ceil(Math.random() * 150);
+            const myPokemon = mapping[AD];
+
+            const digimon = [
+                "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/silver/" + AD + ".png",
+                "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/crystal/" + AD + ".png",
+                "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/gold/" + AD + ".png"
+            ];
+
+            const maincast = [
+                { src: 'static/ash.png', title: 'Ash Ketchum' },
+                { src: 'static/misty.png', title: 'Misty' },
+                { src: 'static/brock.png', title: 'Brock' },
+                { src: 'static/jessie.png', title: 'Jessie' },
+                { src: 'static/james.png', title: 'James' },
+                { src: 'static/gary.png', title: 'Gary Oak' },
+                { src: 'static/delia.png', title: 'Delia Ketchum' },
+                { src: 'static/joy.png', title: 'Nurse Joy' },
+                { src: 'static/jenny.png', title: 'Officer Jenny' },
+                { src: 'static/oak.png', title: 'Professor Oak' }
+            ];
+
+            const avatar = document.querySelector(".selectyourversion");
+            const brock = document.getElementById("myImage");
+
+            let misty = 0;
+            while (misty < 150) {
+                brock.src = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/crystal/" + AD + ".png";
+                misty++;
+            }
+
+            const xhr = new XMLHttpRequest();
+
+            xhr.onreadystatechange = function() {
+                if (xhr.readyState == 4 && xhr.status == 200) {
+                    const response = JSON.parse(xhr.responseText);
+
+                    document.getElementById("pokedex").innerHTML =
+                        "<p>" + response.cleaned_text + "</p><br>";
+
+                    document.getElementById('abilities').innerHTML =
+                        "Abilities: " + "<br>" +
+                        response.abilities.map(a =>
+                            a.charAt(0).toUpperCase() + a.slice(1)
+                        ).join(', ');
+                }
+            };
+
+            xhr.open('GET', '/get_pokemon?pokemonName=' + myPokemon, true);
+            xhr.send();
+
+            checkPokemon(myPokemon);
+
+            document.getElementById("prevSize").onclick = function() {
                 clearInterval(intervalId);
-                let index = 0;
-                intervalId = setInterval(function() {
-                    index = (index + 1) % digimon.length;
+                brock.src = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/silver/" + AD + ".png";
+            };
 
-                    document.getElementById("myImage").src = digimon[index];
+            document.getElementById("presSize").onclick = function() {
+                clearInterval(intervalId);
+                brock.src = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/crystal/" + AD + ".png";
+            };
 
-                }, 500);
-                avatar.style.display = "flex";
-                function showRandomPic() {
-                    // 1. Generate a random index between 0 and the length of the array
-                    const randomIndex = Math.floor(Math.random() * maincast.length);
-                    
-                    // 2. Get the image element by its ID
-                    const imgElement = document.getElementById('castImage')
-                    imgElement.style.display = 'block';
-                    imgElement.src = maincast[randomIndex].src;
-                    imgElement.title = maincast[randomIndex].title;
-                }
-                showRandomPic()
-            
+            document.getElementById("nextSize").onclick = function() {
+                clearInterval(intervalId);
+                brock.src = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/gold/" + AD + ".png";
+            };
+
+            clearInterval(intervalId);
+
+            let index = 0;
+
+            intervalId = setInterval(function() {
+                index = (index + 1) % digimon.length;
+                document.getElementById("myImage").src = digimon[index];
+            }, 500);
+
+            avatar.style.display = "flex";
+
+            function showRandomPic() {
+                const randomIndex = Math.floor(Math.random() * maincast.length);
+                const imgElement = document.getElementById('castImage');
+
+                imgElement.style.display = 'block';
+                imgElement.src = maincast[randomIndex].src;
+                imgElement.title = maincast[randomIndex].title;
+            }
+
+            showRandomPic();
+
             const katakanaToRomaji = {
                 // Basic vowels
                 'ア': 'a', 'イ': 'i', 'ウ': 'u', 'エ': 'e', 'オ': 'o',
@@ -374,10 +535,10 @@
                 // Obsolete characters
                 'ヰ': 'wi', 'ヱ': 'we',
 
-                // Small tsu: requires special handling in your conversion function
+                // Small tsu
                 'ッ': '',
 
-                // Long vowel mark: requires special handling depending on your rules
+                // Long vowel mark
                 'ー': '',
 
                 // Common two-character combinations
@@ -425,7 +586,10 @@
                     } else if (char === "ッ") {
                         const nextRomaji = katakanaToRomaji[chars[i + 1]] || "";
                         const firstConsonant = nextRomaji.match(/^[bcdfghjklmnpqrstvwxyz]/i);
-                        if (firstConsonant) romaji += firstConsonant[0];
+
+                        if (firstConsonant) {
+                            romaji += firstConsonant[0];
+                        }
                     } else {
                         romaji += katakanaToRomaji[char] || char;
                     }
@@ -433,94 +597,190 @@
 
                 return romaji;
             }
+
             async function getPokemon() {
                 const req = await fetch(
                     "https://pokeapi.co/api/v2/pokemon/" + myPokemon
                 );
+
                 if (req.ok) {
                     const ash = await req.json();
                     const speciesReq = await fetch(ash.species.url);
                     const species = await speciesReq.json();
+
                     document.body.classList.add("bursted");
+
                     const japanese = species.names.find(
                         name => name.language.name === "ja"
                     );
-                    let roomaji = species.names.find(
+
+                    const roomaji = species.names.find(
                         name => name.language.name === "roomaji"
                     );
+
                     let finalRomaji = roomaji ? roomaji.name : null;
+
                     if (!finalRomaji && japanese) {
                         finalRomaji = convertToRomajiFallback(japanese.name);
-                        document.getElementById("niponjin").innerHTML = `Romaji: ${finalRomaji.charAt(0).toUpperCase() + finalRomaji.slice(1)}`
                     }
-                    document.getElementById("nihongo").innerHTML = japanese ? `Japanese Name: ${japanese.name}` : "Japanese name not found";
-            
-            const artworkUrl = ash.sprites.other["official-artwork"].front_default;
-            const body = document.getElementById("sugimori");
-                if (artworkUrl) {
-                    body.style.backgroundImage = `url('${artworkUrl}'), url('static/bubbly.jpg')`;
-                    body.style.backgroundRepeat = "no-repeat, no-repeat";
-                    body.style.backgroundAttachment = "fixed, fixed";
-                    body.style.backgroundPosition = "left bottom 30px, center center";
-                    body.style.backgroundSize = "33.33vw auto, cover";
-                    const credit = document.getElementById("art-credit");
-                    if (credit) {
-                        credit.style.display = "block";
-                    }
-                }
-            }
-        }
-            getPokemon();
-        }
-        </script>
-        <script>
-            const h1 = document.querySelector("h1")
-            const letters = h1.innerText.split('')
-            let html = ""
-            letters.forEach(letter=>{
-                let classes = ''
-                if(letter!==' '){
-                    classes = 'letter js-letter'
-                }
-                html = html + `<span class ="${classes}">${letter}</span>`
-            })
-            h1.innerHTML = html
-            const jsLetters = document.querySelectorAll(".js-letter")
-            jsLetters.forEach(node=>{
-                node.addEventListener("mouseover", function(event){
-                    this.classList.add("active")
-                })
-                node.addEventListener("mouseout", function(event){
-                    this.classList.remove("active")
-                })
-            })
-        </script>
-        <script>
-            function toggleDropdown() {
-                var dropdownContent = document.getElementById("dropdownContent");
-                dropdownContent.classList.toggle("show");
-            }
-            window.onclick = function(event) {
-                if (!event.target.matches('#dropdownButton')) {
-                    var dropdowns = document.getElementsByClassName("dropdown-content");
-                    var i;
-                    for (i = 0; i < dropdowns.length; i++) {
-                        var openDropdown = dropdowns[i];
-                        if (openDropdown.classList.contains('show')) {
-                            openDropdown.classList.remove('show');
+
+                    document.getElementById("nihongo").innerHTML =
+                        japanese
+                            ? `Japanese Name: ${japanese.name}`
+                            : "Japanese name not found";
+
+                    document.getElementById("niponjin").innerHTML =
+                        finalRomaji
+                            ? `Romaji: ${finalRomaji.charAt(0).toUpperCase() + finalRomaji.slice(1)}`
+                            : "Romaji not found";
+
+                    const artworkUrl = ash.sprites.other["official-artwork"].front_default;
+                    const body = document.getElementById("sugimori");
+
+                    if (artworkUrl) {
+                        body.style.backgroundImage =
+                            `url('${artworkUrl}'), url('static/bubbly.jpg')`;
+
+                        body.style.backgroundRepeat = "no-repeat, no-repeat";
+                        body.style.backgroundAttachment = "fixed, fixed";
+                        body.style.backgroundPosition = "left bottom 70px, center center";
+                        body.style.backgroundSize = "33.33vw auto, cover";
+
+                        const credit = document.getElementById("art-credit");
+
+                        if (credit) {
+                            credit.style.display = "block";
                         }
                     }
                 }
             }
-        </script>
-    <body>
-        <div class="takeshi">
-            <!-- The image tag where the random picture will show -->
-            <img id="castImage" src="static/ash.png" alt="Cast Member" style="display: none;">
-        </div>
-        <body style="background-color:powderblue;" id="sugimori">        <!-- Place this right before your closing </body> tag -->
+
+            getPokemon();
+        }
+    </script>
+
+    <script>
+        const h1 = document.querySelector("h1");
+        const letters = h1.innerText.split('');
+        let html = "";
+
+        letters.forEach(letter => {
+            let classes = '';
+
+            if (letter !== ' ') {
+                classes = 'letter js-letter';
+            }
+
+            html = html + `<span class="${classes}">${letter}</span>`;
+        });
+
+        h1.innerHTML = html;
+
+        const jsLetters = document.querySelectorAll(".js-letter");
+
+        jsLetters.forEach(node => {
+            node.addEventListener("mouseover", function() {
+                this.classList.add("active");
+            });
+
+            node.addEventListener("mouseout", function() {
+                this.classList.remove("active");
+            });
+        });
+    </script>
+
+    <script>
+        const pokemonHistory = document.getElementById('pokemon-history');
+
+        async function loadPokemonRecords() {
+            const response = await fetch('/get_pokemon_records');
+            const records = await response.json();
+
+            pokemonHistory.innerHTML =
+                '<option value="">Select a saved Pokémon</option>';
+
+            records.forEach(pokemon => {
+                const option = document.createElement('option');
+                option.value = pokemon.id;
+                option.textContent = pokemon.name;
+                pokemonHistory.appendChild(option);
+            });
+        }
+
+        pokemonHistory.addEventListener('change', async function() {
+            const response = await fetch('/get_pokemon_records');
+            const records = await response.json();
+
+            const selectedPokemon = records.find(
+                pokemon => pokemon.id == this.value
+            );
+
+            if (!selectedPokemon) {
+                document.getElementById('pokemon-record').innerHTML = '';
+                return;
+            }
+
+            document.getElementById('pokemon-record').innerHTML = `
+                <h3>${selectedPokemon.name}</h3>
+                <p>Pokédex ID: ${selectedPokemon.id}</p>
+                <p>Abilities: ${selectedPokemon.abilities.join(', ')}</p>
+                <p>${selectedPokemon.description}</p>
+                <small>Saved: ${selectedPokemon.created_at}</small>
+            `;
+        });
+
+        loadPokemonRecords();
+
+        document.getElementById('pokemon-history-toggle').addEventListener('click', function() {
+            const historyList = document.getElementById('pokemon-history-list');
+
+            if (historyList.style.display === 'none') {
+                historyList.style.display = 'block';
+                this.textContent = '▼';
+            } else {
+                historyList.style.display = 'none';
+                this.textContent = '▶';
+            }
+        });
+    </script>
+
+    <script>
+        document.getElementById('syncPokemon').addEventListener('click', async () => {
+            const button = document.getElementById('syncPokemon');
+
+            button.disabled = true;
+            button.querySelector('.text').textContent = 'Syncing...';
+
+            try {
+                const response = await fetch('/sync_pokemon', {
+                    method: 'POST'
+                });
+
+                const data = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(data.error || 'Synchronization failed.');
+                }
+
+                alert(data.message);
+
+            } catch (error) {
+                alert('Sync error: ' + error.message);
+
+            } finally {
+                button.disabled = false;
+                button.querySelector('.text').textContent = 'Sync Pokémon';
+            }
+        });
+    </script>
+
+    <div class="takeshi">
+        <img id="castImage" src="static/ash.png" alt="Cast Member" style="display: none;">
+    </div>
+
     <footer id="art-credit">
         Artwork by Ken Sugimori &bull; &copy; Pokémon / Nintendo
     </footer>
-    </body>
+
+</body>
 </html>

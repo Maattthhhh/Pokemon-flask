@@ -14,7 +14,6 @@
             text-align: center;
             background-color: powderblue;
         }
-
         .letter {
             font-family: 'Pokemon Solid', sans-serif;
             display: inline-block;
@@ -23,11 +22,9 @@
             color: #ffcb05;
             text-shadow: -3px 0 black, 0 3px black, 3px 0 black, 0 -3px black;
         }
-
         .letter.active {
             transform: scale(1.5) rotate(20deg);
         }
-
         h1 {
             display: inline-block;
             margin: 0 0 5px 0;
@@ -113,7 +110,7 @@
         }
 
         #pokedex, #nihongo, #niponjin, #abilities {
-            position: absolute;
+            position: fixed; /* Changed from absolute to fixed */
             right: 5%;
             width: 460px;
             font-family: "Comic Sans MS", "Comic Sans", cursive;
@@ -123,6 +120,7 @@
             text-align: center;
             letter-spacing: 1px;
             line-height: 1.4;
+            z-index: 10; /* Ensures the text stays above background elements */
         }
 
         #nihongo {
@@ -315,14 +313,110 @@
         .nasa-download-btn:hover .text {
             opacity: 1;
         }
+        #auctionLink {
+            position: fixed;
+            top: 20px;
+            right: 25px;
+            z-index: 1000;
+            width: auto;
+            margin: 0;
+        }
+        .pokemon-card {
+            position: fixed;
+            left: 0;
+            bottom: 108px;
+            width: 33.33vw;
+            height: 33.33vw; /* Matches 1:1 official-artwork ratio */
+            perspective: 1000px;
+            z-index: 10; /* Ensures hover isn't blocked by body layers */
+        }
+
+        .pokemon-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+
+        .pokemon-card.is-flipped .pokemon-card-inner {
+          transform: rotateY(180deg);
+        }
+
+        .pokemon-card-front,
+        .pokemon-card-back {
+            position: absolute;
+            inset: 0;
+            box-sizing: border-box;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+
+        /* Front shows only the floating artwork (transparent background) */
+        .pokemon-card-front img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        /* Back shows your text card */
+        .pokemon-card-back {
+            transform: rotateY(180deg);
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 20px;
+            color: white;
+            display: block;
+            overflow-y: auto;
+            box-sizing: border-box;
+        }
+        /* Styled hover pill on the front of the card */
+        .pokemon-card-front::after {
+        content: "Click to see auction update!";
+        position: absolute;
+        bottom: 5px;
+        left: 50%;
+        transform: translateX(-50%) translateY(6px);
+        
+        /* Matches your dark slate & gold theme */
+        background: rgba(15, 23, 42, 0.9);
+        color: #facc15;
+        border: 1px solid #facc15;
+        border-radius: 999px;
+        padding: 6px 14px;
+        
+        font-size: 0.85rem;
+        font-weight: 600;
+        white-space: nowrap;
+        pointer-events: none; /* Prevents badge from interfering with clicks */
+        
+        /* Hidden by default, smooth fade + slide up on hover */
+        opacity: 0;
+        transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+
+        .pokemon-card:hover .pokemon-card-front::after {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+        }
+
     </style>
 </head>
-
 <body id="sugimori" style="background-color:powderblue;">
-
+<div id="pokemon-card" class="pokemon-card" style="display: none;">
+    <div class="pokemon-card-inner">
+        <div class="pokemon-card-front">
+            <img id="pokemon-artwork" src="" alt="Official Artwork" />
+        </div>
+        <div class="pokemon-card-back">
+            <p id="pokemon-back-text">Back text goes here</p>
+        </div>
+    </div>
+</div>
     <img src="static/pokeball.jpg" id="bach">
     <h1>Pokémon!</h1>
-
+    <a href="/auction" id="auctionLink">Pokémon Auction Marketplace</a>
     <br>
     <br>
 
@@ -333,15 +427,17 @@
     </div>
 
     <div id="pokemonInfo"></div>
-    <p id="nihongo"></p>
-    <br>
-    <p id="niponjin"></p>
+<p id="nihongo"></p>
+<br>
+<p id="niponjin"></p>
 
+<div id="pokemon-details-scroll">
     <div id="pokedex">
         {{ cleaned_text }}
     </div>
 
     <div id="abilities"></div>
+</div>
 
     <div id="sizeSelector" class="selectyourversion">
         <button id="prevSize" style="background-color: #4a5568;">Silver</button>
@@ -597,7 +693,6 @@
 
                 return romaji;
             }
-
             async function getPokemon() {
                 const req = await fetch(
                     "https://pokeapi.co/api/v2/pokemon/" + myPokemon
@@ -636,22 +731,51 @@
 
                     const artworkUrl = ash.sprites.other["official-artwork"].front_default;
                     const body = document.getElementById("sugimori");
+                    const card = document.getElementById("pokemon-card");
+                    const artworkImg = document.getElementById("pokemon-artwork");
+
+                    // Keep your static background intact
+                    body.style.backgroundImage = "url('static/bubbly.jpg')";
+                    body.style.backgroundRepeat = "no-repeat";
+                    body.style.backgroundAttachment = "fixed";
+                    body.style.backgroundPosition = "center center";
+                    body.style.backgroundSize = "cover";
 
                     if (artworkUrl) {
-                        body.style.backgroundImage =
-                            `url('${artworkUrl}'), url('static/bubbly.jpg')`;
+                    artworkImg.src = artworkUrl;
+                    card.style.display = "block";
+                    card.classList.remove("is-flipped");
 
-                        body.style.backgroundRepeat = "no-repeat, no-repeat";
-                        body.style.backgroundAttachment = "fixed, fixed";
-                        body.style.backgroundPosition = "left bottom 70px, center center";
-                        body.style.backgroundSize = "33.33vw auto, cover";
+                    // Fetch the story & bid from your Flask route
+                    fetch(`/get_pokemon_story?pokemon_id=${ash.id}`)
+                        .then(res => {
+                        if (!res.ok) throw new Error("Failed to fetch auction story");
+                        return res.json();
+                        })
+                        .then(data => {
+                        const backText = document.getElementById("pokemon-back-text");
 
-                        const credit = document.getElementById("art-credit");
+                        if (data.story) {
+                            backText.innerHTML = `
+                            <div>
+                                <p><strong>Final Bid:</strong> ¥${data.final_yen_bid.toLocaleString()}</p>
+                                <p id="auction-story"></p>
+                            </div>
+                            `;
+                            document.getElementById("auction-story").textContent = data.story;
 
-                        if (credit) {
-                            credit.style.display = "block";
+                        } else {
+                            backText.textContent = "This Pokémon is still awaiting auction. Stay tuned for updates!";
                         }
+                        })
+                        .catch(error => {
+                        console.error("Auction story error:", error);
+                        document.getElementById("pokemon-back-text").textContent =
+                            "Unable to load auction story. Please try again later.";
+                        });
                     }
+
+
                 }
             }
 
@@ -742,6 +866,14 @@
                 this.textContent = '▶';
             }
         });
+        const card = document.getElementById("pokemon-card");
+        card.addEventListener("click", () => {
+        card.classList.toggle("is-flipped");
+        card.title = card.classList.contains("is-flipped")
+        ? "Click to flip back"
+        : "Click to see auction update!";
+        });
+
     </script>
 
     <script>

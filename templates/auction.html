@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Auction Marketplace</title>
+    <style>
+        body {
+            background: #101827;
+            color: #f1f5f9;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px;}
+        .container {
+            max-width: 1100px;
+            margin: auto;}
+        header {
+            text-align: center;
+            margin-bottom: 35px;}
+        header h1 {
+            color: #facc15;
+            font-size: 36px;
+            margin-bottom: 10px;}
+        header p {
+            color: #94a3b8;}
+        .navigation {
+            margin-bottom: 25px;}
+        .navigation a {
+            color: #60a5fa;
+            text-decoration: none;}
+        .market-info {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 25px;}
+        .market-info h2 {
+            margin-top: 0;
+            color: #facc15;}
+        .search-box {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 13px;
+            margin-bottom: 20px;
+            border: 1px solid #475569;
+            border-radius: 8px;
+            background: #1e293b;
+            color: white;
+            font-size: 16px;}
+        .auction-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;}
+        .auction-card {
+            background: transparent;
+            height: 320px;
+            perspective: 1000px;
+            cursor: pointer;}
+        .auction-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s ease-in-out;
+            transform-style: preserve-3d;}
+        .auction-card:hover .auction-card-inner,
+        .auction-card.is-flipped .auction-card-inner {
+            transform: rotateY(180deg);}
+        .auction-card-front,
+        .auction-card-back {
+            position: absolute;
+            inset: 0;
+            box-sizing: border-box;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 20px;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            transition: border-color 0.2s;}
+        .auction-card:hover .auction-card-front,
+        .auction-card:hover .auction-card-back {
+            border-color: #facc15;}
+        .auction-card-back {
+            transform: rotateY(180deg);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #283548 0%, #1e293b 100%);}
+        .auction-card-back img {
+            width: 150px;
+            height: 150px;
+            object-fit: contain;
+            filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.4));}
+        .auction-card h3 {
+            color: #facc15;
+            text-transform: capitalize;
+            margin-top: 0;
+            margin-bottom: 6px;}
+        .pokemon-id {
+            color: #94a3b8;
+            font-size: 13px;
+            margin-top: 0;}
+        .auction-card p {
+            color: #cbd5e1;
+            margin: 10px 0;}
+        .auction-card strong {
+            color: #60a5fa;}
+        .auction-date {
+            font-size: 13px;
+            color: #94a3b8 !important;
+            border-top: 1px solid #334155;
+            padding-top: 12px;
+            margin-top: 15px !important;}
+        #status {
+            color: #94a3b8;
+            text-align: center;
+            margin: 25px 0;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="navigation">
+            <a href="/">← Back to Pokédex</a>
+        </div>
+        <header>
+            <h1>Pokémon Auction Marketplace</h1>
+        </header>
+        <div class="market-info">
+            <h2>Overview</h2>
+            <p>Each listing represents a Pokémon and their latest auction history. Hover or click a card to view artwork.</p>
+            <p id="total-auctions">Loading auction records...</p>
+        </div>
+        <input
+            type="text"
+            id="search"
+            class="search-box"
+            placeholder="Search Pokémon..."
+        >
+        <p id="status">Retrieving auction records...</p>
+        <div id="auction-list" class="auction-grid"></div>
+    </div>
+    <script>
+        const auctionAPI = '/get_all_auction_history';
+        let auctionRecords = [];
+        async function getAuctions() {
+            const status = document.getElementById('status');
+            try { const response = await fetch(auctionAPI);
+                if (!response.ok) {
+                    throw new Error('Could not retrieve auction records.');}
+                const data = await response.json();
+                auctionRecords = data.auction_history;
+                document.getElementById('total-auctions').textContent =
+                    `Total Pokémon auction records: ${auctionRecords.length}`;
+                displayAuctions(auctionRecords);
+            } catch (error) {
+                status.textContent =
+                    'Unable to load auction records. Make sure the Collatz Flask app is running on port 5001.';
+                console.error(error);}}
+        function displayAuctions(records) { const auctionList = document.getElementById('auction-list');
+            const status = document.getElementById('status');
+            auctionList.innerHTML = '';
+            if (records.length === 0) {
+                status.textContent = 'No auction records found.';
+                return;}
+            status.textContent = `Showing ${records.length} records`;
+            records.forEach(auction => { // Outer card container
+                const card = document.createElement('div');
+                card.className = 'auction-card'; // Optional click toggle for mobile/touchscreens
+                card.addEventListener('click', () => card.classList.toggle('is-flipped')); // Inner 3D rotating wrapper
+                const cardInner = document.createElement('div');
+                cardInner.className = 'auction-card-inner';// FRONT FACE: Auction Details
+                const cardFront = document.createElement('div');
+                cardFront.className = 'auction-card-front';
+                const pokemonName = document.createElement('h3');
+                pokemonName.textContent = auction.pokemon_name;
+                const pokemonId = document.createElement('p');
+                pokemonId.className = 'pokemon-id';
+                pokemonId.textContent = `Pokédex #${auction.pokemon_id}`;
+                const startingNumber = document.createElement('p');
+                startingNumber.innerHTML =
+                    `<strong>Starting Price:</strong> ¥${Number(auction.starting_number).toLocaleString('ja-JP')}`;
+                const iterations = document.createElement('p');
+                iterations.innerHTML =
+                    `<strong>Number of Total Bids:</strong> ${Number(auction.iterations).toLocaleString('ja-JP')}`;
+                const maxValue = document.createElement('p');
+                maxValue.innerHTML =
+                    `<strong>Winning Bid:</strong> ¥${Number(auction.max_value).toLocaleString('ja-JP')}`;
+                const date = document.createElement('p');
+                date.className = 'auction-date';
+                date.textContent = `Recorded: ${auction.created_at}`;
+                cardFront.append(
+                    pokemonName,
+                    pokemonId,
+                    startingNumber,
+                    iterations,
+                    maxValue,
+                    date
+                );                
+                // BACK FACE: Official PokéAPI Artwork
+                const cardBack = document.createElement('div');
+                cardBack.className = 'auction-card-back';
+
+                const artworkImg = document.createElement('img');
+
+                artworkImg.src = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${auction.pokemon_id}.png`;
+
+                artworkImg.alt = auction.pokemon_name;
+                artworkImg.loading = 'lazy';
+
+                // Fallback to standard sprite if official artwork is missing
+                artworkImg.onerror = () => {
+                    artworkImg.onerror = null;
+                    artworkImg.src = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${auction.pokemon_id}.png`;
+                };
+
+                const backTitle = document.createElement('h3');
+                backTitle.textContent = auction.pokemon_name;
+                backTitle.style.marginTop = '12px';
+                cardBack.append(artworkImg, backTitle);
+                cardInner.append(cardFront, cardBack);
+                card.appendChild(cardInner);
+                auctionList.appendChild(card);
+            });}
+        document.getElementById('search').addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            const filteredRecords = auctionRecords.filter(auction =>
+                auction.pokemon_name.toLowerCase().includes(searchTerm)
+            );
+        displayAuctions(filteredRecords);});
+        getAuctions();
+    </script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django Task Manager</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: powderblue;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .task-container {
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 4px 4px 0 #333;
+        }
+
+        input, button {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        li {
+            text-align: left;
+            padding: 8px;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="task-container">
+        <h1>Django Task Manager</h1>
+
+        <form id="task-form">
+            <input
+                type="text"
+                id="task-title"
+                placeholder="Enter a new task"
+                required
+            >
+            <button type="submit">Add Task</button>
+        </form>
+
+        <h2>Task List</h2>
+        <ul id="task-list"></ul>
+
+        <a href="/">Back to Pokémon Homepage</a>
+    </div>
+
+    
+<script>
+    async function loadTasks() {
+        const response = await fetch('/api/django-tasks');
+        const tasks = await response.json();
+
+        const taskList = document.getElementById('task-list');
+        taskList.innerHTML = '';
+
+        tasks.forEach(task => {
+            const li = document.createElement('li');
+
+            li.textContent =
+                li.textContent =
+                    `${task.title} (${task.complete ? 'Completed' : 'Pending'})`;
+            taskList.appendChild(li);
+        });
+    }
+
+    document.getElementById('task-form').addEventListener('submit', async function(event) {
+        event.preventDefault();
+
+        const titleInput = document.getElementById('task-title');
+
+        const response = await fetch('/api/django-tasks', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                title: titleInput.value
+            })
+        });
+
+        if (response.ok) {
+            titleInput.value = '';
+            await loadTasks();
+        } else {
+            alert('Unable to add task.');
+        }
+    });
+
+    loadTasks();
+</script>
+</body>
+</html>

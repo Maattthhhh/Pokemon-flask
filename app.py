@@ -9,7 +9,10 @@ import json
 from dotenv import load_dotenv
 from pathlib import Path
 from contextlib import closing
+from flask_cors import CORS
+from datetime import datetime, timezone
 
+DJANGO_API_URL = "http://127.0.0.1:8000/api/tasks/"
 iss_db = Path(__file__).resolve().parent.parent / "tracking-iss-flask" / "iss_history.db"
 
 load_dotenv()
@@ -20,6 +23,7 @@ headers = {
 }
 my_email = os.getenv("MY_SCRAPER_EMAIL", "satoshi.kon.fanboy@gmail.com")
 app = Flask(__name__)
+CORS(app, origins=["https://maattthhhh.github.io"])
 
 def create_database():
     conn = sqlite3.connect('pokemon.db')
@@ -65,6 +69,7 @@ COLLATZ_DATABASE = os.path.join(
     "Collatz-flask",
     "collatz.db"
 )
+print("Using Collatz database:", os.path.abspath(COLLATZ_DATABASE))
 
 if not os.path.isfile(COLLATZ_DATABASE):
     raise FileNotFoundError(
@@ -174,7 +179,7 @@ def sync_iss_to_hubspot():
             "iss_latitude": record["latitude"],
             "iss_longitude": record["longitude"],
             "iss_weather": record["weather"] or "",
-            "iss_temperature": record["temperature"],
+            "iss_temperature": round(float(str(record["temperature"]).replace("°C", "").strip())),
             "wikipedia_title": record["wiki_title"] or "",
             "wikipedia_url": record["wiki_url"] or "",
             "wikipedia_description": record["wiki_description"] or "",
@@ -188,9 +193,69 @@ def sync_iss_to_hubspot():
         if not response.ok:
             print("HubSpot status:", response.status_code)
             print("HubSpot response:", response.text)
-            return
+            return False
         updated += 1
     print("HubSpot products updated with ISS data:", updated)
+    return True
+
+
+@app.route('/save_iss_observation', methods=['POST'])
+def save_iss_observation():
+    data = request.get_json()
+
+    if not data or not all(
+        key in data for key in ['latitude', 'longitude', 'location', 'weather', 'temperature']
+    ):
+        return jsonify({"status": "error", "message": "Missing ISS data"}), 400
+
+    connection = sqlite3.connect(iss_db)
+    cursor = connection.cursor()
+
+    cursor.execute("""
+        INSERT INTO iss_records
+        (
+            recorded_at,
+            latitude,
+            longitude,
+            location,
+            weather,
+            temperature,
+            wiki_title,
+            wiki_url,
+            wiki_description,
+            wiki_image
+        )
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    """, (
+        datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S"),
+        data['latitude'],
+        data['longitude'],
+        data['location'],
+        data['weather'],
+        data['temperature'],
+        data.get('wiki_title'),
+        data.get('wiki_url'),
+        data.get('wiki_description'),
+        data.get('wiki_image')
+    ))
+
+    connection.commit()
+    connection.close()
+    assign_iss_records()
+    hubspot_synced = sync_iss_to_hubspot()
+
+    if not hubspot_synced:
+        return jsonify({
+            "status": "partial_success",
+            "message": "ISS observation saved, but HubSpot synchronization failed."
+        }), 502
+
+    return jsonify({
+        "status": "success",
+        "message": "ISS observation saved and HubSpot synchronization completed."
+            if hubspot_synced
+            else "ISS observation saved, but HubSpot synchronization failed."
+    }), 200
 
 def sync_pokemon_to_hubspot():
     if not hubspot_key:
@@ -298,11 +363,19 @@ def get_auction_history(pokemon_id):
             WHERE pokemon_id = ?
             ORDER BY created_at DESC
         """, (pokemon_id,)).fetchall()
+        if not auctions:
+            auctions = conn.execute("""
+                SELECT auction_id AS id, starting_number,
+                       iterations, max_value, pokemon_id,
+                       pokemon_name, created_at
+                FROM pokemon_auctions
+                WHERE pokemon_id = ?
+                ORDER BY created_at DESC
+            """, (pokemon_id,)).fetchall()
     return jsonify({
         "pokemon_id": pokemon_id,
         "auction_history": [dict(row) for row in auctions]
     })
-
 @app.route('/get_all_auction_history')
 def get_all_auction_history():
     with closing(get_collatz_db()) as conn:
@@ -381,11 +454,21 @@ def get_pokemon():
         # Retrieve Pokémon auction history
         with closing(get_collatz_db()) as auction_conn:
             auctions = auction_conn.execute("""
-                SELECT id, starting_number, iterations, max_value, created_at
+                SELECT id, starting_number, iterations,
+                       max_value, created_at
                 FROM collatz_records
                 WHERE pokemon_id = ?
                 ORDER BY created_at DESC
             """, (ash['id'],)).fetchall()
+
+            if not auctions:
+                auctions = auction_conn.execute("""
+                    SELECT auction_id AS id, starting_number,
+                           iterations, max_value, created_at
+                    FROM pokemon_auctions
+                    WHERE pokemon_id = ?
+                    ORDER BY created_at DESC
+                """, (ash['id'],)).fetchall()
 
         with closing(sqlite3.connect('pokemon.db')) as iss_conn:
             iss_conn.row_factory = sqlite3.Row
@@ -490,8 +573,8 @@ def generate_auction_story(pokemon_id):
         """, (pokemon_id,)).fetchone()
     if not poke_iss:
         return jsonify({"error": "Pokémon not found in database"}), 404
-
-    # 2. Grab latest Collatz auction record
+    
+    # 2. Grab latest auction record
     with closing(get_collatz_db()) as auction_conn:
         auction = auction_conn.execute("""
             SELECT starting_number, iterations, max_value, created_at
@@ -501,6 +584,14 @@ def generate_auction_story(pokemon_id):
             LIMIT 1
         """, (pokemon_id,)).fetchone()
 
+        if not auction:
+            auction = auction_conn.execute("""
+                SELECT starting_number, iterations, max_value, created_at
+                FROM pokemon_auctions
+                WHERE pokemon_id = ?
+                ORDER BY created_at DESC
+                LIMIT 1
+            """, (pokemon_id,)).fetchone()
     if not auction:
         return jsonify({"error": "No auction record found for this Pokémon"}), 404
 
@@ -533,7 +624,7 @@ def generate_auction_story(pokemon_id):
     - Abilities: {poke_iss['abilities']}
     - Pokédex Lore: {poke_iss['description']}
     - Capture / ISS Flyover Location: {poke_iss['location'] or 'Open Ocean'}
-    - Local Weather at Capture: {poke_iss['weather'] or 'Unknown'}, {poke_iss['temperature']}°
+    - Local Weather at Capture: {poke_iss['weather'] or 'Unknown'}, {poke_iss['temperature']}
     - Wikipedia Fact About Capture Site ({poke_iss['wiki_title']}): {poke_iss['wiki_description'] or 'No wiki data'}
     
     - Auction Records (the ONLY bidding statistics):
@@ -615,7 +706,7 @@ def generate_auction_story(pokemon_id):
         """, (pokemon_id,)).fetchone()
 
     if hubspot_product:
-        requests.patch(
+        hubspot_response = requests.patch(
             f"https://api.hubapi.com/crm/v3/objects/products/{hubspot_product['hubspot_product_id']}",
             headers=headers,
             json={
@@ -625,11 +716,37 @@ def generate_auction_story(pokemon_id):
             },
             timeout=30
         )
+        if hubspot_response.status_code != 200:
+            print("HubSpot story sync failed:", hubspot_response.status_code)
+            print(hubspot_response.text)
+    
     return jsonify({
         "pokemon": poke_iss["name"],
         "final_yen_bid": final_yen_bid,
         "story": story
     })
+
+@app.route('/api/django-tasks', methods=['GET', 'POST'])
+def add_django_task():
+    if request.method == 'GET':
+        response = requests.get(
+            DJANGO_API_URL,
+            timeout=10
+    )
+    else:
+        data = request.get_json()
+        response = requests.post(
+            DJANGO_API_URL + "add/",
+            json=data,
+            timeout=10
+    )
+
+    return jsonify(response.json()), response.status_code
+
+@app.route('/django-tasks')
+def django_tasks_page():
+    return render_template('django_tasks.html')
+
 if __name__ == '__main__':
     create_database()
     app.run(debug=True)

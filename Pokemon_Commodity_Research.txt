@@ -1,0 +1,2251 @@
+POKEMON COMMODITY RESEARCH
+=================================================================
+Research date: 2026-12-16 17:55:33
+Exchange-rate source: open.er-api.com
+Exchange-rate update: Wed, 16 Dec 2026 00:02:31 +0000
+Pokémon entries: 86
+=================================================================
+
+POKEMON: POLIWAG
+-----------------------------------------------------------------
+Winning bid: ¥205,536,040
+Height: 0.6 m
+Weight: 12.4 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+No credible match found. The sources do not provide a definitive answer to the specific query about a real-world commodity or product related to Marine & Aquatic with documented import or export restrictions, trade sanctions, embargoes, government seizures, or documented illicit-market activity, with a market valuation or documented transaction value closest to JPY 205,536,040. The sources mention Japan's shellfish and seafood exports facing trade restrictions and the US Seafood Import Ban affecting various countries, but none detail a specific transaction or commodity matching the requested criteria.
+
+Extracted original price: JPY 205,536,040.00
+Converted price: ¥205,536,040.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- Japan — Sanctions & Embargoes — bifrostindex
+  https://bifrostindex.ai/guides/japan/sanctions-and-embargoes
+- Nance Lou Roy on Facebook: "Japan Japan's shellfish and seafood exports in 2026 face shifting global markets, ongoing trade rest…"
+  https://www.facebook.com/NanceRose/posts/japanjapans-shellfish-and-seafood-exports-in-2026-face-shifting-global-markets-o/38171868049127963
+- US Seafood Import Ban 2026: $3.6 Billion in Trade Threatened by Marine Mammal Protection Act
+  https://www.linkedin.com/pulse/us-seafood-import-ban-2026-36-billion-trade-knqmc
+
+=================================================================
+
+POKEMON: SANDSHREW
+-----------------------------------------------------------------
+Winning bid: ¥11,236,804
+Height: 0.6 m
+Weight: 12 kg
+Ability category: Mineral & Geological
+
+RESEARCH RESULT
+COMMODITY: Rare earth elements
+COUNTRY: Japan
+TRADE STATUS: Export restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: The Japanese government has designated 35 types of minerals, including rare earth elements, as strategic minerals and is stockpiling them through JOGMEC. The government releases stockpiled amounts to adjust supply levels amid export restrictions.
+SOURCE: https://www.ajupress.com/view/20261123142470241
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Japan Releases 103.5 Billion Won in Strategic Minerals Amid Export Restrictions | Aju Press
+  https://www.ajupress.com/view/20261123142470241
+- Mineral Commodity Summaries 2026
+  https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf
+- Japan: Update on sanction measures against Russia - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+=================================================================
+
+POKEMON: GENGAR
+-----------------------------------------------------------------
+Winning bid: ¥9,728,260
+Height: 1.5 m
+Weight: 40.5 kg
+Ability category: Chemical & Industrial
+
+RESEARCH RESULT
+COMMODITY: PFAS substances (specifically PFHxS) COUNTRY: Japan TRADE STATUS: Comprehensive ban on production, import, and use; restrictions on related product imports PRICE: Not found PRICE BASIS: Not found CONNECTION: Japan has imposed a comprehensive ban on production, import, and use of 117 PFAS substances, including PFHxS, starting from June 17, 2026, affecting electronics and textile industry supply chains. SOURCE: https://news.chemnet.com/news-4406.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Import and Export Restrictions Imposed on Two Substances | Sandler, Travis & Rosenberg, P.A.
+  https://www.strtrade.com/trade-news-resources/str-trade-report/august/import-and-export-restrictions-imposed-on-two-substances
+- Summary of 2026 Global Import and Export Bans on Energy and Chemical Products - ChemNet
+  https://news.chemnet.com/news-4406.html
+- Japan adds industrial goods and chemicals to Russia export control list | Global Sanctions
+  https://globalsanctions.com/2026/10/japan-adds-industrial-goods-and-chemicals-to-russia-export-control-list
+
+=================================================================
+
+POKEMON: EEVEE
+-----------------------------------------------------------------
+Winning bid: ¥9,603,664
+Height: 0.3 m
+Weight: 6.5 kg
+Ability category: Specialty & Advanced Materials
+
+RESEARCH RESULT
+COMMODITY: ASML Holding N.V. EUV lithography machines COUNTRY: China TRADE STATUS: US ban on selling advanced equipment to China PRICE: Not found PRICE BASIS: Not found CONNECTION: The US has banned ASML Holding N.V. from selling its advanced EUV lithography machines to China since 2022. SOURCE: https://finance.yahoo.com/news/28-embargoed-sanctioned-countries-us-220854893.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- 28 Embargoed and Sanctioned Countries by the US
+  https://finance.yahoo.com/news/28-embargoed-sanctioned-countries-us-220854893.html
+- US imposes sanctions on Congolese militia and mining entities over illicit minerals trade
+  https://finance.yahoo.com/news/us-imposes-sanctions-congolese-militia-093010709.html
+- 21st EU Sanctions Package - Presse-Blog
+  https://www.presse-blog.com/2026/08/26/21st-eu-sanctions-package
+
+=================================================================
+
+POKEMON: IVYSAUR
+-----------------------------------------------------------------
+Winning bid: ¥9,496,744
+Height: 1 m
+Weight: 13 kg
+Ability category: Agricultural & Botanical
+
+RESEARCH RESULT
+COMMODITY: Urea and nitrogen fertilizers COUNTRY: China TRADE STATUS: export bans, quotas, and licensing requirements PRICE: Not found PRICE BASIS: Not found CONNECTION: China has kept strict controls on fertilizer shipments, including MAP, DAP, and other phosphate products, at least through August 2026, while maintaining close oversight of urea exports under quota-style arrangements. SOURCE: https://commodity-board.com/new-wave-of-export-controls-on-fertilizers-and-staple-foods-raises-fresh-volatility-risks
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Export Restrictions on Fertilizers and Key Crops Shake Global Agri Trade
+  https://commodity-board.com/new-export-restrictions-on-agricultural-commodities-and-fertilizers-revive-supply-risk-for-global-markets
+- JAPAN STRENGTHENS IMPORT CONTROLS ON AGRICULTURAL PRODUCTS FROM JULY 29, 2026: KEY PHYTOSANITARY REQUIREMENTS TO NOTE
+  https://vantage-logistics.com.vn/japan-strengthens-import-controls-on-agricultural-products-from-july-29-2026-key-phytosanitary-requirements-to-note-bv825.htm
+- Export Controls on Fertilizers and Food Commodities Tighten Global Supply
+  https://commodity-board.com/new-wave-of-export-controls-on-fertilizers-and-staple-foods-raises-fresh-volatility-risks
+
+=================================================================
+
+POKEMON: BULBASAUR
+-----------------------------------------------------------------
+Winning bid: ¥8,555,272
+Height: 0.7 m
+Weight: 6.9 kg
+Ability category: Agricultural & Botanical
+
+RESEARCH RESULT
+COMMODITY: SoybeansCOUNTRY: JapanTRADE STATUS: Import restrictionsPRICE: Not foundPRICE BASIS: Not foundCONNECTION: Japan imposed quotas on soybean imports in the mid-1960s due to balance of payments problems. The embargo on soybean exports by the United States in 1974 also impacted Japan's food security. SOURCE: https://scholarlycommons.law.case.edu/cgi/viewcontent.cgi?article=1819&context=jil
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- 📊 Export restrictions on staple crops are measures governments use to limit, or place conditions on, exports of crops like wheat, maize, rice and soybeans. They can take different forms. The 2026… | OECD Trade and Agriculture
+  https://www.linkedin.com/posts/oecd-trade-and-agriculture_export-restrictions-on-staple-crops-are-activity-7530940849896062976-nwXN
+- ⏳ For markets, uncertainty around export restrictions on staple crops is not only about whether a measure exists, but also how long it will remain in force. The 2026 edition of the OECD Inventory of… | OECD Trade and Agriculture
+  https://www.linkedin.com/posts/oecd-trade-and-agriculture_for-markets-uncertainty-around-export-activity-7533100082066264064-yFxR
+- Japan's Quantitative Restrictions on the Importation of Agricultural Products
+  https://scholarlycommons.law.case.edu/cgi/viewcontent.cgi?article=1819&context=jil
+
+=================================================================
+
+POKEMON: RHYHORN
+-----------------------------------------------------------------
+Winning bid: ¥8,405,188
+Height: 1 m
+Weight: 115 kg
+Ability category: Mineral & Geological
+
+RESEARCH RESULT
+COMMODITY: Rare earth elements COUNTRY: China TRADE STATUS: export restrictions PRICE: Not found PRICE BASIS: Not found CONNECTION: China's export restrictions on rare earth elements have affected Japanese industry, with Japan experiencing increased import prices for minerals like white tantalum. SOURCE: https://www.ajupress.com/view/20261123142470241
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Japan Releases 103.5 Billion Won in Strategic Minerals Amid Export Restrictions | Aju Press
+  https://www.ajupress.com/view/20261123142470241
+- USGS Releases 2026 Mineral Commodity Summaries | U.S. Geological Survey (USGS) posted on the topic | LinkedIn
+  https://www.linkedin.com/posts/usgs_the-usgs-releases-mineral-commodity-summaries-activity-7425659024173572097-rjBU
+- Critical Minerals, International Trade and Economic Security (EN)
+  https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/critical-minerals-international-trade-and-economic-security_0b9a4da8/78f969ed-en.pdf
+
+=================================================================
+
+POKEMON: LAPRAS
+-----------------------------------------------------------------
+Winning bid: ¥6,592,696
+Height: 2.5 m
+Weight: 220 kg
+Ability category: Transportation & Aerospace
+
+RESEARCH RESULT
+COMMODITY: Aerospace components
+COUNTRY: Russia
+TRADE STATUS: export restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: After the 2022 takeover of Ukraine, Western governments introduced complete export restrictions on aerospace technologies supplied to Russia, including aircraft spare parts, avionics, and dual-use aerospace components. These restrictions aimed to limit aviation operational capability and stop dual-use technology from entering military aerospace programs.
+SOURCE: https://oneunionsolutions.com/blog/how-sanctioned-aerospace-parts-bypassed-export-controls-through-third-country-trade-routes
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- How Sanctioned Aerospace Parts Are Shipping by Countries
+  https://oneunionsolutions.com/blog/how-sanctioned-aerospace-parts-bypassed-export-controls-through-third-country-trade-routes
+- New Export Restrictions and Controls | ASA Web Log
+  https://aviation-suppliers.org/2023/02/24/new-export-restrictions-and-controls
+- Aviation Finance: 2025 Sanctions Update and 2026 Outlook | Insights | Holland & Knight
+  https://www.hklaw.com/en/insights/publications/2026/02/aviation-finance-2025-sanctions-update-and-2026-outlook
+
+=================================================================
+
+POKEMON: PSYDUCK
+-----------------------------------------------------------------
+Winning bid: ¥5,642,944
+Height: 0.8 m
+Weight: 19.6 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+COMMODITY: Fish and fish products
+COUNTRY: 46 nations
+TRADE STATUS: import restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: The Department of Commerce has announced that, beginning Jan. 1, 2026, it will prohibit imports of fish and fish products from 240 fisheries from 46 nations that have been denied comparability findings under the Marine Mammal Protection Act.
+SOURCE: https://www.strtrade.com/trade-news-resources/str-trade-report/trade-report/september/widespread-seafood-import-restrictions-to-be-imposed-starting-jan-1
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  http://www.differencebetween.info/difference-between-sanction-and-embargo
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  https://differencebetween.info/difference-between-sanction-and-embargo
+- Widespread Seafood Import Restrictions to be Imposed Starting Jan. 1 | Sandler, Travis & Rosenberg, P.A.
+  https://www.strtrade.com/trade-news-resources/str-trade-report/trade-report/september/widespread-seafood-import-restrictions-to-be-imposed-starting-jan-1
+
+=================================================================
+
+POKEMON: MAGNEMITE
+-----------------------------------------------------------------
+Winning bid: ¥5,623,504
+Height: 0.3 m
+Weight: 6 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: Uranium
+COUNTRY: Russia
+TRADE STATUS: Temporarily limited exports of enriched uranium to the United States
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: The Russian government temporarily limited exports of enriched uranium to the United States in response to a US ban on imports of Russian enriched uranium, though the exact price and basis for this trade restriction are not provided.
+SOURCE: https://tadviser.com/index.php/Article:Uranium_(market)
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- TradeTech – Uranium Prices & Analysis since 1968
+  https://www.uranium.info/trade_restrictions.php
+- Uranium (market)
+  https://tadviser.com/index.php/Article:Uranium_(market)
+- Global Uranium Market Size, Share & Forecast 2034
+  https://www.maximizemarketresearch.com/market-report/global-uranium-market/331104
+
+=================================================================
+
+POKEMON: MAGNETON
+-----------------------------------------------------------------
+Winning bid: ¥5,452,864
+Height: 1 m
+Weight: 60 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: Uranium
+COUNTRY: Russia
+TRADE STATUS: US import ban and export restrictions
+PRICE: Not found
+PRICE BASIS: Not applicable
+CONNECTION: The US has imposed an import ban on Russian low-enriched uranium, with waivers and export restrictions in place, affecting trade dynamics.
+SOURCE: https://trade-war.org/articles/russian-uranium-us-waivers-export-licences
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- TradeTech – Uranium Prices & Analysis since 1968
+  https://uranium.info/trade_restrictions.php
+- US imports of Russian low-enriched uranium depend on permits at both ends · Trade War
+  https://trade-war.org/articles/russian-uranium-us-waivers-export-licences
+- TradeTech – Uranium Prices & Analysis since 1968
+  https://www.tradetech.com/trade_restrictions.php
+
+=================================================================
+
+POKEMON: RAPIDASH
+-----------------------------------------------------------------
+Winning bid: ¥5,399,296
+Height: 1.7 m
+Weight: 95 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: Energy Equipment
+COUNTRY: Not specified
+TRADE STATUS: Expanded dual-use controls under the Wassenaar Arrangement, mandatory carbon intensity certification, U.S. BIS licensing
+PRICE: Not found
+PRICE BASIS: Not applicable
+CONNECTION: The 2026 trade framework introduces significant requirements for industrial equipment, impacting a majority of mid-to-high-end components
+SOURCE: https://www.hantecorg.com/news/Regulations/What-global-trade-restrictions-introduced-in-2026-mean-for-energy-sector-equipment-importers.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Impact of Geopolitical Sanctions on Commodities 2026 | Lodfy
+  https://lodfy.app/blog/impact-geopolitical-sanctions-commodities-2026
+- https://lawcrafted.com/energy-export-and-import-laws/
+  https://lawcrafted.com/energy-export-and-import-laws
+- 2026 Global Trade Restrictions: Energy Equipment Import Impact
+  https://www.hantecorg.com/news/Regulations/What-global-trade-restrictions-introduced-in-2026-mean-for-energy-sector-equipment-importers.html
+
+=================================================================
+
+POKEMON: JOLTEON
+-----------------------------------------------------------------
+Winning bid: ¥4,717,924
+Height: 0.8 m
+Weight: 24.5 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: Coltan COUNTRY: Democratic Republic of the Congo TRADE STATUS: sanctioned due to illicit minerals trade PRICE: Not found PRICE BASIS: Not found CONNECTION: The US imposed sanctions on Congolese militia and mining entities for allegedly selling minerals smuggled from militia-controlled areas, including coltan, which is processed into tantalum used in electronics. SOURCE: https://finance.yahoo.com/news/us-imposes-sanctions-congolese-militia-093010709.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- US imposes sanctions on Congolese militia and mining entities over illicit minerals trade
+  https://finance.yahoo.com/news/us-imposes-sanctions-congolese-militia-093010709.html
+- Raiffeisen Bank International-Linked Customs Records Show $1.19 Billion in Trade Matching Sanctions and Export-Control Restrictions While €12.6 Billion Remains Trapped in Russia – Grizzly Research LLC
+  https://grizzlyreports.com/rbi#billion
+- 28 Embargoed and Sanctioned Countries by the US
+  https://finance.yahoo.com/news/28-embargoed-sanctioned-countries-us-220854893.html
+
+=================================================================
+
+POKEMON: PORYGON
+-----------------------------------------------------------------
+Winning bid: ¥4,483,348
+Height: 0.8 m
+Weight: 36.5 kg
+Ability category: Specialty & Advanced Materials
+
+RESEARCH RESULT
+COMMODITY: Rare Earths
+COUNTRY: China
+TRADE STATUS: Export restrictions to Japan
+PRICE: Not found
+PRICE BASIS: Not specified
+CONNECTION: China imposed export restrictions on rare earth elements to Japan in January 2026, targeting materials critical for electronics, automotive, and defense applications.
+SOURCE: https://grokipedia.com/page/2026_Chinese_rare_earth_export_restrictions_to_Japan
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Export Controls on Advanced Materials Are Reshaping Global Tech Trade - Global Trade Magazine
+  https://www.globaltrademag.com/export-controls-on-advanced-materials-are-reshaping-global-tech-trade
+- The Differences Between Sanctions and Embargoes | GovFacts
+  https://govfacts.org/explainer/understanding-sanctions-vs-embargoes-a-citizens-guide-to-u-s-foreign-policy-tools
+- 2026 Chinese rare earth export restrictions to Japan — Grokipedia
+  https://grokipedia.com/page/2026_Chinese_rare_earth_export_restrictions_to_Japan
+
+=================================================================
+
+POKEMON: DIGLETT
+-----------------------------------------------------------------
+Winning bid: ¥4,467,076
+Height: 0.2 m
+Weight: 0.8 kg
+Ability category: Mineral & Geological
+
+RESEARCH RESULT
+COMMODITY: Tungsten\nCOUNTRY: United States\nTRADE STATUS: new export restrictions\nPRICE: Not found\nPRICE BASIS: Not found\nCONNECTION: The Trump administration issued new export restrictions on tungsten in August 2026.\nSOURCE: https://www.jetro.go.jp/ext_images/theme/wto-fta/news/pdf/w_c_monthly_report-202608.pdf
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- US Multilateral Trade and Policy Developments
+  https://www.jetro.go.jp/ext_images/theme/wto-fta/news/pdf/w_c_monthly_report-202608.pdf
+- Critical Mineral Export Controls: Status and Timeline
+  https://criticalstrategicmetals.com/geopolitics/export-controls-and-restrictions
+- Japan Releases 103.5 Billion Won in Strategic Minerals Amid Export Restrictions | Aju Press
+  https://www.ajupress.com/view/20261123142470241
+
+=================================================================
+
+POKEMON: CHANSEY
+-----------------------------------------------------------------
+Winning bid: ¥4,445,764
+Height: 1.1 m
+Weight: 34.6 kg
+Ability category: Biological & Pharmaceutical
+
+RESEARCH RESULT
+COMMODITY: Advanced biopharmaceuticals
+COUNTRY: China
+TRADE STATUS: new export restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: China’s Ministry of Commerce (MOFCOM) and Ministry of Science and Technology (MOST) jointly issued Announcement No. 48 of 2026, proposing new export restrictions on certain advanced biopharmaceuticals.
+SOURCE: https://www.jdsupra.com/topics/export-controls/pharmaceutical-industry/china
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Export Controls, Pharmaceutical Industry, China | JD Supra
+  https://www.jdsupra.com/topics/export-controls/pharmaceutical-industry/china
+- Japan: Further sanctions in response to the Russian invasion of Ukraine, including an expanded ban on exports of industrial goods (October 2026) - Global Trade Alert
+  https://globaltradealert.org/state-act/101135-japan-further-sanctions-in-response-to-the-russian-invasion-of-ukraine-including-an-expanded-ban-on-exports-of-industrial-goods-october-2026
+- The Impact of Global Trade on the Life Sciences Sector | Bennett Jones
+  https://www.bennettjones.com/Insights/Blogs/2026/05/The-Impact-of-Global-Trade-on-the-Life-Sciences-Sector
+
+=================================================================
+
+POKEMON: MAGIKARP
+-----------------------------------------------------------------
+Winning bid: ¥3,714,820
+Height: 0.9 m
+Weight: 10 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+COMMODITY: Seafood
+COUNTRY: Japan
+TRADE STATUS: import restrictions
+PRICE: Not found
+PRICE BASIS: Not applicable
+CONNECTION: Hong Kong has imposed import restrictions on seafood from 10 Japanese prefectures, including Tokyo and Fukushima, starting August 24, 2023.
+SOURCE: https://exportcompliancedaily.com/article/2023/08/23/hong-kong-to-impose-import-restrictions-on-japanese-seafood-2308220022
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Hong Kong to Impose Import Restrictions on Japanese Seafood
+  https://exportcompliancedaily.com/article/2023/08/23/hong-kong-to-impose-import-restrictions-on-japanese-seafood-2308220022?BC=bc_676cbb6ff2f1a
+- news.gov.hk - Aquatic products controls maintained
+  https://www.news.gov.hk/eng/2025/06/20250630/20250630_102033_963.html
+- US Seafood Import Ban 2026: $3.6 Billion in Trade Threatened by Marine Mammal Protection Act
+  https://www.linkedin.com/pulse/us-seafood-import-ban-2026-36-billion-trade-knqmc
+
+=================================================================
+
+POKEMON: PIDGEY
+-----------------------------------------------------------------
+Winning bid: ¥3,625,540
+Height: 0.3 m
+Weight: 1.8 kg
+Ability category: Transportation & Aerospace
+
+RESEARCH RESULT
+COMMODITY: AI Chips COUNTRY: Japan TRADE STATUS: New Export Restrictions Imposed PRICE: Not found PRICE BASIS: Not found CONNECTION: The sources mention new export restrictions imposed on AI Chips in November 2026. The specific price is not documented in the sources. SOURCE: https://www.strtrade.com/trade-news-resources/str-trade-report/august/export-restrictions-have-real-costs-for-u-s-companies-report-finds
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Trade Restrictions 2026: Sanctions, Embargoes, Controls
+  https://www.lenzo.ai/blog/trade-restrictions-2026-sanctions-embargoes-export-controls
+- Export Restrictions Have Real Costs for U.S. Companies, Report Finds | Sandler, Travis & Rosenberg, P.A.
+  https://www.strtrade.com/trade-news-resources/str-trade-report/august/export-restrictions-have-real-costs-for-u-s-companies-report-finds
+- At a glance: trade sanctions in Japan - Lexology
+  https://www.lexology.com/library/detail.aspx?g=5aaaadc7-47f3-47be-a4c7-bdea64c39910
+
+=================================================================
+
+POKEMON: GLOOM
+-----------------------------------------------------------------
+Winning bid: ¥3,158,512
+Height: 0.8 m
+Weight: 8.6 kg
+Ability category: Agricultural & Botanical
+
+RESEARCH RESULT
+COMMODITY: Fertilizers
+COUNTRY: China
+TRADE STATUS: Export restrictions
+PRICE: Not found
+PRICE BASIS: Not specified
+CONNECTION: China’s 2026 list of goods subject to license requirements and quotas includes fertilizers, which are reshaping trade routes and adding upward pressure to prices for import-dependent markets.
+SOURCE: https://commodity-board.com/new-export-restrictions-on-fertilizers-and-key-agri-products-raise-fresh-supply-and-price-risks
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Fertilizer and Agricultural Export Restrictions Disrupt Global Trade Flows
+  https://commodity-board.com/new-export-restrictions-on-fertilizers-and-key-agri-products-raise-fresh-supply-and-price-risks
+- 📊 Export restrictions on staple crops are measures governments use to limit, or place conditions on, exports of crops like wheat, maize, rice and soybeans. They can take different forms. The 2026… | OECD Trade and Agriculture
+  https://www.linkedin.com/posts/oecd-trade-and-agriculture_export-restrictions-on-staple-crops-are-activity-7530940849896062976-nwXN
+- View Rule
+  https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=200210&RIN=0694-AC37
+
+=================================================================
+
+POKEMON: GROWLITHE
+-----------------------------------------------------------------
+Winning bid: ¥3,127,876
+Height: 0.7 m
+Weight: 19 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: PFAS substances (117 PFAS substances in total) COUNTRY: Japan TRADE STATUS: Comprehensive ban on production, import and use; restrictions on related product imports PRICE: Not found PRICE BASIS: Not specified CONNECTION: Japan has implemented a comprehensive ban on production, import, and use of 117 PFAS substances, affecting electronics and textile industry supply chains. SOURCE: https://news.chemnet.com/news-4406.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Summary of 2026 Global Import and Export Bans on Energy and Chemical Products - ChemNet
+  https://news.chemnet.com/news-4406.html
+- Impact of Geopolitical Sanctions on Commodities 2026 | Lodfy
+  https://lodfy.app/blog/impact-geopolitical-sanctions-commodities-2026
+- https://lawcrafted.com/energy-export-and-import-laws/
+  https://lawcrafted.com/energy-export-and-import-laws
+
+=================================================================
+
+POKEMON: SQUIRTLE
+-----------------------------------------------------------------
+Winning bid: ¥2,983,732
+Height: 0.5 m
+Weight: 9 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+COMMODITY: Fish and fish products
+COUNTRY: 46 nations
+TRADE STATUS: import restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: The Department of Commerce has announced that, beginning Jan. 1, 2026, it will prohibit imports of fish and fish products from 240 fisheries from 46 nations that have been denied comparability findings under the Marine Mammal Protection Act.
+SOURCE: https://www.strtrade.com/trade-news-resources/str-trade-report/trade-report/september/widespread-seafood-import-restrictions-to-be-imposed-starting-jan-1
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Widespread Seafood Import Restrictions to be Imposed Starting Jan. 1 | Sandler, Travis & Rosenberg, P.A.
+  https://www.strtrade.com/trade-news-resources/str-trade-report/trade-report/september/widespread-seafood-import-restrictions-to-be-imposed-starting-jan-1
+- Briefing to the Japanese government on concerns over seafood products associated with illegal,
+  https://ejfoundation.org/resources/downloads/Japan-briefing-seafood-IUU-HR-2024.pdf
+- Embargo vs Sanction: Key Differences in Trade Restrictions
+  https://www.macrocove.com/fundamental/embargo-vs-sanction
+
+=================================================================
+
+POKEMON: PARAS
+-----------------------------------------------------------------
+Winning bid: ¥2,964,040
+Height: 0.3 m
+Weight: 5.4 kg
+Ability category: Biological & Pharmaceutical
+
+RESEARCH RESULT
+COMMODITY: Chemical compound used in pharmaceutical manufacturing
+COUNTRY: Japan
+TRADE STATUS: Sanctions under FEFTA
+PRICE: Not found
+PRICE BASIS: Not specified
+CONNECTION: The Foreign Exchange and Foreign Trade Act (FEFTA) in Japan includes sanctions on certain chemical compounds used in pharmaceutical manufacturing, with enforcement by the Ministry of Economy, Trade and Industry (METI). No specific transaction value matching JPY 2,964,040 was documented.
+SOURCE: https://bifrostindex.ai/guides/japan/sanctions-and-embargoes
+
+Extracted original price: JPY 2,964,040.00
+Converted price: ¥2,964,040.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- International Trade 2026 - Japan | Global Practice Guides | Chambers and Partners
+  https://practiceguides.chambers.com/practice-guides/international-trade-2026/japan/trends-and-developments/O23612
+- Trade Restrictions 2026: Sanctions, Embargoes, and Controls
+  https://www.lenzo.ai/blog/trade-restrictions-2026-sanctions-embargoes-export-controls
+- Japan — Sanctions & Embargoes — bifrostindex
+  https://bifrostindex.ai/guides/japan/sanctions-and-embargoes
+
+=================================================================
+
+POKEMON: VICTREEBEL
+-----------------------------------------------------------------
+Winning bid: ¥2,940,304
+Height: 1.7 m
+Weight: 15.5 kg
+Ability category: Agricultural & Botanical
+
+RESEARCH RESULT
+COMMODITY: Fertilizers
+COUNTRY: China
+TRADE STATUS: Export restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: China’s 2026 list of goods subject to license requirements and quotas includes fertilizers, which are reshaping trade routes and adding upward pressure to prices for import-dependent markets.
+SOURCE: https://commodity-board.com/new-export-restrictions-on-fertilizers-and-key-agri-products-raise-fresh-supply-and-price-risks
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Fertilizer and Agricultural Export Restrictions Disrupt Global Trade Flows
+  https://commodity-board.com/new-export-restrictions-on-fertilizers-and-key-agri-products-raise-fresh-supply-and-price-risks
+- Fertilizer and Food Export Restrictions Stir Volatility in Global Agri-Commodity Markets
+  https://commodity-board.com/global-export-curbs-on-fertilizers-and-key-food-staples-raise-new-risks-for-agri-commodity-trade
+- 📊 Export restrictions on staple crops are measures governments use to limit, or place conditions on, exports of crops like wheat, maize, rice and soybeans. They can take different forms. The 2026… | OECD Trade and Agriculture
+  https://www.linkedin.com/posts/oecd-trade-and-agriculture_export-restrictions-on-staple-crops-are-activity-7530940849896062976-nwXN
+
+=================================================================
+
+POKEMON: CHARMANDER
+-----------------------------------------------------------------
+Winning bid: ¥2,873,140
+Height: 0.6 m
+Weight: 8.5 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: Electrical Products COUNTRY: Indonesia TRADE STATUS: Import Restriction Measures PRICE: Not found PRICE BASIS: Not found CONNECTION: Indonesia has imposed import restriction measures on electrical products, which Japan has been seeking to mitigate. SOURCE: https://www.meti.go.jp/english/report/data/2026WTO/pdf/20260612_02en.pdf
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Impact of Geopolitical Sanctions on Commodities 2026 | Lodfy
+  https://lodfy.app/blog/impact-geopolitical-sanctions-commodities-2026
+- Economic sanctions
+  https://en.wikipedia.org/wiki/Economic_sanctions
+- METI Priorities Based on the 2026 Report on Compliance ...
+  https://www.meti.go.jp/english/report/data/2026WTO/pdf/20260612_02en.pdf
+
+=================================================================
+
+POKEMON: ARBOK
+-----------------------------------------------------------------
+Winning bid: ¥2,869,828
+Height: 3.5 m
+Weight: 65 kg
+Ability category: Chemical & Industrial
+
+RESEARCH RESULT
+COMMODITY: PFAS substances (117 PFAS substances in total) COUNTRY: Japan TRADE STATUS: Comprehensive ban on production, import and use; restrictions on related product imports PRICE: Not found PRICE BASIS: Not found CONNECTION: Japan has implemented a comprehensive ban on PFAS substances, affecting electronics and textile industry supply chains. SOURCE: https://news.chemnet.com/news-4406.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Summary of 2026 Global Import and Export Bans on Energy and Chemical Products - ChemNet
+  https://news.chemnet.com/news-4406.html
+- Japan adds industrial goods and chemicals to Russia export control list | Global Sanctions
+  https://globalsanctions.com/2026/10/japan-adds-industrial-goods-and-chemicals-to-russia-export-control-list
+- Japan has included chemical raw materials such as sulfur, benzene, chlorine gas and plastics in its export ban against Russia, which will take effect on October 16. - ChemNet
+  https://news.chemnet.com/news-10516.html
+
+=================================================================
+
+POKEMON: PIDGEOTTO
+-----------------------------------------------------------------
+Winning bid: ¥2,869,828
+Height: 1.1 m
+Weight: 30 kg
+Ability category: Transportation & Aerospace
+
+RESEARCH RESULT
+COMMODITY: Aviation components
+COUNTRY: Russia and Belarus
+TRADE STATUS: documented restriction, sanction, seizure, or illicit trade
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Sanctions on Russia and Belarus include aviation components, but no specific transaction value matching JPY 2,869,828 is documented in the sources.
+SOURCE: https://celna24.pl/en/trade-sanctions
+
+Extracted original price: JPY 2,869,828.00
+Converted price: ¥2,869,828.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- Trade Sanctions and Embargo - Complete Guide | Celna24.pl
+  https://celna24.pl/en/trade-sanctions
+- Sanctions 2026 - Japan | Global Practice Guides | Chambers and Partners
+  https://practiceguides.chambers.com/practice-guides/sanctions-2026/japan/trends-and-developments/O26631
+- International Trade & Sanctions in Japan | Lawyer — VLO Law Firm
+  https://vlolawfirm.com/tpost/japan-trade-sanctions
+
+=================================================================
+
+POKEMON: PARASECT
+-----------------------------------------------------------------
+Winning bid: ¥2,864,968
+Height: 1 m
+Weight: 29.5 kg
+Ability category: Biological & Pharmaceutical
+
+RESEARCH RESULT
+COMMODITY: Machine-tool software COUNTRY: Japan TRADE STATUS: export restrictions PRICE: Not found PRICE BASIS: Not found CONNECTION: Japan has imposed export restrictions on machine-tool software as part of its sanction measures against Russia. SOURCE: https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Japan - Prohibited & Restricted Imports
+  https://www.trade.gov/country-commercial-guides/japan-prohibited-restricted-imports#main-content
+- United Kingdom: Government revises the list of medicines subject to export restrictions (November 2026) - Global Trade Alert
+  https://globaltradealert.org/state-act/102011-united-kingdom-government-revises-the-list-of-medicines-subject-to-export-restrictions-november-2026
+- Japan: Update on sanction measures against Russia - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+=================================================================
+
+POKEMON: SHELLDER
+-----------------------------------------------------------------
+Winning bid: ¥2,819,332
+Height: 0.3 m
+Weight: 4 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+COMMODITY: Tuna
+COUNTRY: Vietnam
+TRADE STATUS: import ban by the US
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: The US has imposed an import ban on 12 restricted seafood products from Vietnam, including tuna, effective from 2026.
+SOURCE: https://www.ocean-treasure.com/news/us-seafood-import-ban-2026
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Chambers and Partners | Researching Outstanding Lawyers Globally | chambers.com
+  https://practiceguides.chambers.com/practice-guides/sanctions-2026/japan/trends-and-developments
+- US Seafood Import Ban 2026 - Ocean Treasure
+  https://www.ocean-treasure.com/news/us-seafood-import-ban-2026
+- Japan’s Agriculture Minister Requests “Immediate Removal” of Import Restrictions Associated with Offshore Release of ALPS-Treated Water - JAPAN ATOMIC INDUSTRIAL FORUM, INC.
+  https://www.jaif.or.jp/en/news/7168?doing_wp_cron=1795376614.7363290786743164062500
+
+=================================================================
+
+POKEMON: TENTACRUEL
+-----------------------------------------------------------------
+Winning bid: ¥2,757,400
+Height: 1.6 m
+Weight: 55 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+COMMODITY: Shellfish and seafood
+COUNTRY: Japan
+TRADE STATUS: ongoing trade restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Japan's shellfish and seafood exports in 2026 face shifting global markets, ongoing trade restrictions, and a strong push toward aquaculture and automation.
+SOURCE: https://www.facebook.com/NanceRose/posts/japanjapans-shellfish-and-seafood-exports-in-2026-face-shifting-global-markets-o/38171868049127963
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Import Restrictions Possible on China, Mexico, Russia for IUU Fishing | Sandler, Travis & Rosenberg, P.A.
+  https://www.strtrade.com/trade-news-resources/str-trade-report/september/import-restrictions-possible-on-china-mexico-russia-for-iuu-fishing
+- Nance Lou Roy on Facebook: "Japan Japan's shellfish and seafood exports in 2026 face shifting global markets, ongoing trade rest…"
+  https://www.facebook.com/NanceRose/posts/japanjapans-shellfish-and-seafood-exports-in-2026-face-shifting-global-markets-o/38171868049127963
+- Trade Sanctions - FinanceFacts101
+  https://financefacts101.com/understanding-trade-sanctions-a-comprehensive-guide-for-institutional-investors
+
+=================================================================
+
+POKEMON: RHYDON
+-----------------------------------------------------------------
+Winning bid: ¥2,598,856
+Height: 1.9 m
+Weight: 120 kg
+Ability category: Mineral & Geological
+
+RESEARCH RESULT
+COMMODITY: White tantalum
+COUNTRY: Japan
+TRADE STATUS: Export restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: The Japanese government has designated 35 types of minerals, including rare earth elements and rare metals, as strategic minerals and is stockpiling them through JOGMEC. When demand surges or supply decreases, these strategic minerals are supplied to companies. The government also releases stockpiled amounts to adjust supply levels.
+SOURCE: https://www.ajupress.com/view/20261123142470241
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Japan Releases 103.5 Billion Won in Strategic Minerals Amid Export Restrictions | Aju Press
+  https://www.ajupress.com/view/20261123142470241
+- Mineral Commodity Summaries 2026
+  https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf
+- Japan: Update on sanction measures against Russia - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+=================================================================
+
+POKEMON: KRABBY
+-----------------------------------------------------------------
+Winning bid: ¥2,583,376
+Height: 0.4 m
+Weight: 6.5 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+COMMODITY: Japanese seafood COUNTRY: Japan TRADE STATUS: import restrictions imposed by Hong Kong PRICE: Not found PRICE BASIS: Not found CONNECTION: Hong Kong has imposed import restrictions on aquatic products from 10 Japanese prefectures, including Tokyo and Fukushima, starting August 24, 2023. SOURCE: https://exportcompliancedaily.com/article/2023/08/23/hong-kong-to-impose-import-restrictions-on-japanese-seafood-2308220022
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Hong Kong to Impose Import Restrictions on Japanese Seafood
+  https://exportcompliancedaily.com/article/2023/08/23/hong-kong-to-impose-import-restrictions-on-japanese-seafood-2308220022?BC=bc_676cbb6ff2f1a
+- news.gov.hk - Aquatic products controls maintained
+  https://www.news.gov.hk/eng/2025/06/20250630/20250630_102033_963.html
+- Japan’s Agriculture Minister Requests “Immediate Removal” of Import Restrictions Associated with Offshore Release of ALPS-Treated Water - JAPAN ATOMIC INDUSTRIAL FORUM, INC.
+  https://www.jaif.or.jp/en/news/7168?doing_wp_cron=1795376614.7363290786743164062500
+
+=================================================================
+
+POKEMON: GOLEM
+-----------------------------------------------------------------
+Winning bid: ¥2,579,200
+Height: 1.4 m
+Weight: 300 kg
+Ability category: Mineral & Geological
+
+RESEARCH RESULT
+COMMODITY: Cobalt
+COUNTRY: Congo
+TRADE STATUS: export restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: The Congo imposed restrictions on cobalt exports in early 2025 after the price dropped to a nine-year low, replacing the ban with a quota system in October 2025. The export volume for the rest of 2025 was restricted to 18,125 tonnes, while the 2026 margin was set at 96,600 tonnes. 
+SOURCE: https://www.importglobals.com/blog/resource-nationalism-critical-mineral-restrictions-impact-on-global-importexport-trade
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Resource Nationalism & Critical Mineral Restrictions: Impact on Global Import-Export Trade
+  https://www.importglobals.com/blog/resource-nationalism-critical-mineral-restrictions-impact-on-global-importexport-trade
+- Critical Mineral Export Controls, Price Growth & Recycling (USGS 2026) | CriticalMineralsData.org
+  https://criticalmineralsdata.org/export-controls
+- How Sanctions Affect the Diamond and Gem Market: Supply Chains, Prices, and Provenance in 2026 | Reuven Veksler
+  https://reuvenveksler.com/education/how-sanctions-affect-the-diamond-and-gem-market-supply-chains-prices-and-provenance-in-2026
+
+=================================================================
+
+POKEMON: TANGELA
+-----------------------------------------------------------------
+Winning bid: ¥2,497,552
+Height: 1 m
+Weight: 35 kg
+Ability category: Agricultural & Botanical
+
+RESEARCH RESULT
+COMMODITY: Crops
+COUNTRY: Japan
+TRADE STATUS: Export restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Japan has enacted legislation to block unauthorized crop exports, with a specialized organization to track and protect botanical intellectual property.
+SOURCE: https://streamlinefeed.co.ke/news/japan-enacts-landmark-legislation-to-block-unauthorized-crop-exports
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Fertilizer and Agricultural Export Restrictions Disrupt Global Trade Flows
+  https://commodity-board.com/new-export-restrictions-on-fertilizers-and-key-agri-products-raise-fresh-supply-and-price-risks
+- Fertilizer and Food Export Restrictions Stir Volatility in Global Agri-Commodity Markets
+  https://commodity-board.com/global-export-curbs-on-fertilizers-and-key-food-staples-raise-new-risks-for-agri-commodity-trade
+- Japan Enacts Landmark Legislation to Block Unauthorized Crop Exports
+  https://streamlinefeed.co.ke/news/japan-enacts-landmark-legislation-to-block-unauthorized-crop-exports
+
+=================================================================
+
+POKEMON: ABRA
+-----------------------------------------------------------------
+Winning bid: ¥2,228,632
+Height: 0.9 m
+Weight: 19.5 kg
+Ability category: Optical & Sensory
+
+RESEARCH RESULT
+COMMODITY: Optical instruments and apparatuses under HS Chapter 90
+COUNTRY: Japan
+TRADE STATUS: export restrictions on items to Russia
+PRICE: Not found
+PRICE BASIS: Not specified
+CONNECTION: Japan expanded its Russia-related export restrictions to include optical instruments and apparatuses under HS Chapter 90
+SOURCE: https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Japan: Update on sanction measures against Russia - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+- The Difference between Sanctions and Embargoes | sanctions.io
+  https://www.sanctions.io/blog/the-difference-between-sanctions-and-embargoes
+- What Are Sanctions and Embargoes? - Sanction Scanner
+  https://www.sanctionscanner.com/blog/what-are-sanctions-and-embargoes-1289
+
+=================================================================
+
+POKEMON: KAKUNA
+-----------------------------------------------------------------
+Winning bid: ¥1,881,256
+Height: 0.6 m
+Weight: 10 kg
+Ability category: Structural & Protective
+
+RESEARCH RESULT
+No credible match found. The provided sources discuss the broad impact of embargoes, sanctions, and trade restrictions on commodities but do not document a specific commodity with a documented transaction value closest to JPY 1,881,256. They mention the complexity and evolving nature of trade restrictions but do not provide a precise match for the requested criteria.
+
+Extracted original price: JPY 1,881,256.00
+Converted price: ¥1,881,256.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- What Is an Embargo? How Trade Restrictions Impact Markets
+  https://www.macrocove.com/fundamental/what-is-an-embargo
+- Impact of Geopolitical Sanctions on Commodities 2026 | Lodfy
+  https://lodfy.app/blog/impact-geopolitical-sanctions-commodities-2026
+- Trade Restrictions 2026: Sanctions, Embargoes, Controls
+  https://www.lenzo.ai/blog/trade-restrictions-2026-sanctions-embargoes-export-controls
+
+=================================================================
+
+POKEMON: POLIWRATH
+-----------------------------------------------------------------
+Winning bid: ¥1,815,208
+Height: 1.3 m
+Weight: 54 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+No credible match found. The provided sources do not document a specific commodity or product related to Marine & Aquatic with import or export restrictions, trade sanctions, embargoes, government seizures, or documented illicit-market activity, nor do they provide a market valuation or documented transaction value closest to JPY 1,815,208.
+
+Extracted original price: JPY 1,815,208.00
+Converted price: ¥1,815,208.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- AMLTRIX Framework | OSINT & External Source Verification | AMLTRIX Framework
+  https://framework.amltrix.com/mitigations/M0021-osint-external-source-verification
+- What Are Sanctions and Embargoes? - Sanction Scanner
+  https://www.sanctionscanner.com/blog/what-are-sanctions-and-embargoes-1289
+- Embargo vs Sanction: Key Differences in Trade Restrictions
+  https://www.macrocove.com/fundamental/embargo-vs-sanction
+
+=================================================================
+
+POKEMON: FEAROW
+-----------------------------------------------------------------
+Winning bid: ¥1,795,012
+Height: 1.2 m
+Weight: 38 kg
+Ability category: Transportation & Aerospace
+
+RESEARCH RESULT
+No credible match found. The sources provided do not document a specific commodity or product related to Transportation & Aerospace with import or export restrictions, trade sanctions, embargoes, government seizures, or documented illicit-market activity, nor do they mention a market valuation or documented transaction value closest to JPY 1,795,012. The sources mainly discuss general trade sanctions and restrictions in Japan but do not provide specific details on commodities, prices, or transactions matching the criteria.
+
+Extracted original price: JPY 1,795,012.00
+Converted price: ¥1,795,012.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- Japan — Sanctions & Embargoes — bifrostindex
+  https://bifrostindex.ai/guides/japan/sanctions-and-embargoes
+- At a glance: trade sanctions in Japan - Lexology
+  https://www.lexology.com/library/detail.aspx?g=5aaaadc7-47f3-47be-a4c7-bdea64c39910
+- Export Restrictions Have Real Costs for U.S. Companies, Report Finds | Sandler, Travis & Rosenberg, P.A.
+  https://www.strtrade.com/trade-news-resources/str-trade-report/august/export-restrictions-have-real-costs-for-u-s-companies-report-finds
+
+=================================================================
+
+POKEMON: STARYU
+-----------------------------------------------------------------
+Winning bid: ¥1,771,780
+Height: 0.8 m
+Weight: 34.5 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+COMMODITY: Seafood
+COUNTRY: 46 nations
+TRADE STATUS: import restrictions
+PRICE: Not found
+PRICE BASIS: Not applicable
+CONNECTION: NOAA Fisheries has imposed seafood import restrictions on 46 nations, citing the need for adequate protections to ensure the safety of marine mammals during commercial fishing.
+SOURCE: https://www.nationalfisherman.com/noaa-fisheries-issues-seafood-import-restrictions-on-46-nations
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Widespread Seafood Import Restrictions to be Imposed Starting Jan. 1 | Sandler, Travis & Rosenberg, P.A.
+  https://www.strtrade.com/trade-news-resources/str-trade-report/september/widespread-seafood-import-restrictions-to-be-imposed-starting-jan-1
+- Import Restrictions Possible on China, Mexico, Russia for IUU Fishing | Sandler, Travis & Rosenberg, P.A.
+  https://www.strtrade.com/trade-news-resources/str-trade-report/september/import-restrictions-possible-on-china-mexico-russia-for-iuu-fishing
+- NOAA Fisheries issues seafood import restrictions on 46 nations | National Fisherman
+  https://www.nationalfisherman.com/noaa-fisheries-issues-seafood-import-restrictions-on-46-nations
+
+=================================================================
+
+POKEMON: MUK
+-----------------------------------------------------------------
+Winning bid: ¥1,744,072
+Height: 1.2 m
+Weight: 30 kg
+Ability category: Chemical & Industrial
+
+RESEARCH RESULT
+COMMODITY: PFHxS and 116 other PFAS substances (117 PFAS substances in total) COUNTRY: Japan TRADE STATUS: Comprehensive ban on production, import and use; restrictions on related product imports PRICE: Not found PRICE BASIS: Not found CONNECTION: The ban affects electronics and textile industry supply chains, accelerating global substitution efforts SOURCE: https://news.chemnet.com/news-4406.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Summary of 2026 Global Import and Export Bans on Energy and Chemical Products - ChemNet
+  https://news.chemnet.com/news-4406.html
+- Japan adds industrial goods and chemicals to Russia export control list | Global Sanctions
+  https://globalsanctions.com/2026/10/japan-adds-industrial-goods-and-chemicals-to-russia-export-control-list
+- Import and Export Restrictions Imposed on Two Substances | Sandler, Travis & Rosenberg, P.A.
+  https://www.strtrade.com/trade-news-resources/str-trade-report/august/import-and-export-restrictions-imposed-on-two-substances
+
+=================================================================
+
+POKEMON: ARCANINE
+-----------------------------------------------------------------
+Winning bid: ¥1,576,576
+Height: 1.9 m
+Weight: 155 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: PFAS substances (117 PFAS substances in total) COUNTRY: Japan TRADE STATUS: Comprehensive ban on production, import and use; restrictions on related product imports PRICE: Not found PRICE BASIS: Not specified CONNECTION: Japan has implemented a comprehensive ban on production, import, and use of 117 PFAS substances, affecting electronics and textile industry supply chains. SOURCE: https://news.chemnet.com/news-4406.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Summary of 2026 Global Import and Export Bans on Energy and Chemical Products - ChemNet
+  https://news.chemnet.com/news-4406.html
+- Impact of Geopolitical Sanctions on Commodities 2026 | Lodfy
+  https://lodfy.app/blog/impact-geopolitical-sanctions-commodities-2026
+- https://lawcrafted.com/energy-export-and-import-laws/
+  https://lawcrafted.com/energy-export-and-import-laws
+
+=================================================================
+
+POKEMON: PERSIAN
+-----------------------------------------------------------------
+Winning bid: ¥1,520,224
+Height: 1 m
+Weight: 32 kg
+Ability category: Specialty & Advanced Materials
+
+RESEARCH RESULT
+COMMODITY: Gallium
+COUNTRY: China
+TRADE STATUS: export restrictions
+PRICE: Not found
+PRICE BASIS: Not applicable
+CONNECTION: China imposed export restrictions on gallium in 2023, causing a significant price increase to $3,050 per kilogram by July 2026, reflecting the impact of the restrictions.
+SOURCE: https://note.com/hirokimiyano/n/n80640431b3b5?hl=en
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Gallium Up 9x in 3 Years to $3,050 per Kilo: The Reality of 'Decoupling from China' After 3 Years of Rare Metal Restrictions｜宮野宏樹
+  https://note.com/hirokimiyano/n/n80640431b3b5?hl=en
+- 2026 Chinese rare earth export restrictions to Japan — Grokipedia
+  https://grokipedia.com/page/2026_Chinese_rare_earth_export_restrictions_to_Japan
+- OECD Inventory of Export Restrictions on Critical Raw Materials 2026 (EN)
+  https://ieu-monitoring.com/wp-content/uploads/2026/04/oecd-critical-raw-materials-april-2026-d5ca8f62-en.pdf
+
+=================================================================
+
+POKEMON: METAPOD
+-----------------------------------------------------------------
+Winning bid: ¥1,498,408
+Height: 0.7 m
+Weight: 9.9 kg
+Ability category: Structural & Protective
+
+RESEARCH RESULT
+COMMODITY: Certain industrial goods, chemicals, plastics, steel, non-ferrous metal products, machinery, measuring, and medical instruments
+COUNTRY: Japan
+TRADE STATUS: export restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Japan expanded its Russia-related export restrictions on 6 October 2026, adding a broad range of industrial goods to its list of items prohibited for export to Russia.
+SOURCE: https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- What Is an Embargo? How Trade Restrictions Impact Markets
+  https://www.macrocove.com/fundamental/what-is-an-embargo
+- Trade Restrictions 2026: Sanctions, Embargoes, Controls
+  https://www.lenzo.ai/blog/trade-restrictions-2026-sanctions-embargoes-export-controls
+- Japan: Update on sanction measures against Russia - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+=================================================================
+
+POKEMON: MAGMAR
+-----------------------------------------------------------------
+Winning bid: ¥1,461,616
+Height: 1.3 m
+Weight: 44.5 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+No credible match found. The sources provided do not document a specific commodity or product related to Energy & Electrical with import or export restrictions, trade sanctions, embargoes, government seizures, or documented illicit-market activity, nor do they provide a documented transaction value closest to JPY 1,461,616. The sources mainly discuss the general framework of sanctions and trade restrictions in Japan but do not specify a commodity or product meeting the criteria.
+
+Extracted original price: JPY 1,461,616.00
+Converted price: ¥1,461,616.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- Japan — Sanctions & Embargoes — bifrostindex
+  https://bifrostindex.ai/guides/japan/sanctions-and-embargoes
+- At a glance: trade sanctions in Japan - Lexology
+  https://www.lexology.com/library/detail.aspx?g=5aaaadc7-47f3-47be-a4c7-bdea64c39910
+- Japan’s Record Exports Cannot Outrun Its Rising Energy Import Bill | Japan.co.jp
+  https://japan.co.jp/e/reports/japan-record-exports-energy-trade-deficit-2026.html
+
+=================================================================
+
+POKEMON: BEEDRILL
+-----------------------------------------------------------------
+Winning bid: ¥1,436,728
+Height: 1 m
+Weight: 29.5 kg
+Ability category: Biological & Pharmaceutical
+
+RESEARCH RESULT
+COMMODITY: Pharmaceuticals
+COUNTRY: Japan
+TRADE STATUS: import restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Japan imposes restrictions on the sale or use of certain products including pharmaceuticals, with private importation permitted for personal use or consumption within specific limits.
+SOURCE: https://www.trade.gov/country-commercial-guides/japan-prohibited-restricted-imports#main-content
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Japan - Prohibited & Restricted Imports
+  https://www.trade.gov/country-commercial-guides/japan-prohibited-restricted-imports#main-content
+- United Kingdom: Government revises the list of medicines subject to export restrictions (November 2026) - Global Trade Alert
+  https://globaltradealert.org/state-act/102011-united-kingdom-government-revises-the-list-of-medicines-subject-to-export-restrictions-november-2026
+- Japan: Update on sanction measures against Russia - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+=================================================================
+
+POKEMON: VENUSAUR
+-----------------------------------------------------------------
+Winning bid: ¥1,397,248
+Height: 2 m
+Weight: 100 kg
+Ability category: Agricultural & Botanical
+
+RESEARCH RESULT
+No credible match found. The sources do not provide documented cases of import or export restrictions, trade sanctions, embargoes, government seizures, or illicit-market activity related to a commodity or product with a documented transaction value closest to JPY 1,397,248. The sources mention import restrictions on horticultural commodities and export restrictions on staple crops but do not specify any transaction values close to the requested amount.
+
+Extracted original price: JPY 1,397,248.00
+Converted price: ¥1,397,248.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- Southern District Times on Facebook: "The Ministry of Lands and Agriculture has introduced import restrictions on 18 horticultural commodi…"
+  https://www.facebook.com/southerndistricttimes/posts/the-ministry-of-lands-and-agriculture-has-introduced-import-restrictions-on-18-h/1491446486425357
+- 📊 Export restrictions on staple crops are measures governments use to limit, or place conditions on, exports of crops like wheat, maize, rice and soybeans. They can take different forms. The 2026… | OECD Trade and Agriculture
+  https://www.linkedin.com/posts/oecd-trade-and-agriculture_export-restrictions-on-staple-crops-are-activity-7530940849896062976-nwXN
+- Agricultural Commodity Market Business Report 2025-2030: Expanding Regional Trade, Tech-driven Logistics, and Digital Market Platforms Further Bolster Growth Potential
+  https://finance.yahoo.com/news/agricultural-commodity-market-business-report-112500389.html
+
+=================================================================
+
+POKEMON: MEOWTH
+-----------------------------------------------------------------
+Winning bid: ¥1,366,864
+Height: 0.4 m
+Weight: 4.2 kg
+Ability category: Specialty & Advanced Materials
+
+RESEARCH RESULT
+COMMODITY: Gallium COUNTRY: China TRADE STATUS: export restrictions imposed in August 2023, resulting in significant price increase and supply disruptions PRICE: $3,050 per kilo, approximately 450,000 Japanese yen PRICE BASIS: market valuation CONNECTION: The export restrictions have led to a ninefold increase in gallium's price and significant supply issues for countries like Japan SOURCE: URL not provided
+
+Extracted original price: USD 3,050.00
+Converted price: ¥493,687.28
+Difference from winning bid: 63.88%
+Price comparison: Distant price match
+
+SOURCE LINKS
+- Gallium Up 9x in 3 Years to $3,050 per Kilo: The Reality of 'Decoupling from China' After 3 Years of Rare Metal Restrictions｜宮野宏樹
+  https://note.com/hirokimiyano/n/n80640431b3b5?hl=en
+- TRADIUM Market Report
+  https://cdn.strategicmetalsinvest.com/wp-content/uploads/2026/04/TRADIUM-Market-Report-Q1-2026.pdf
+- 2026 Chinese rare earth export restrictions to Japan — Grokipedia
+  https://grokipedia.com/page/2026_Chinese_rare_earth_export_restrictions_to_Japan
+
+=================================================================
+
+POKEMON: RAICHU
+-----------------------------------------------------------------
+Winning bid: ¥1,276,936
+Height: 0.8 m
+Weight: 30 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: Power Equipment
+COUNTRY: Russia
+TRADE STATUS: Generally prohibited for energy-sector items under U.S. Department of the Treasury OFAC sanctions
+PRICE: Not found
+PRICE BASIS: Not applicable
+CONNECTION: The U.S. Department of the Treasury OFAC sanctions prohibit the shipment of power equipment to Russia's energy sector. 
+SOURCE: https://uspeglobal.com/articles/shipping-power-equipment-to-sanctioned-countries
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Shipping Power Equipment To Sanctioned Countries | USP&E
+  https://uspeglobal.com/articles/shipping-power-equipment-to-sanctioned-countries
+- Electric System Equipment Imports from Some Countries Prohibited | Sandler, Travis & Rosenberg, P.A.
+  https://www.strtrade.com/trade-news-resources/str-trade-report/august/electric-system-equipment-imports-from-some-countries-prohibited
+- US Government Imposes Sanctions Prohibiting Importation of Russian Energy Products and New Investments in the Russian Energy Sector - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/us-government-imposes-sanctions-prohibiting-importation-of-russian-energy-products-and-new-investments-in-the-russian-energy-sector
+
+=================================================================
+
+POKEMON: VULPIX
+-----------------------------------------------------------------
+Winning bid: ¥1,188,376
+Height: 0.6 m
+Weight: 9.9 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: PFAS substances (specifically PFHxS) COUNTRY: Japan TRADE STATUS: Comprehensive ban on production, import, and use; restrictions on related product imports PRICE: Not found PRICE BASIS: Not specified CONNECTION: Japan has implemented a comprehensive ban on production, import, and use of 117 PFAS substances, including PFHxS, since June 17, 2026, affecting electronics and textile industry supply chains. No specific price was documented in the sources. SOURCE: https://news.chemnet.com/news-4406.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Summary of 2026 Global Import and Export Bans on Energy and Chemical Products - ChemNet
+  https://news.chemnet.com/news-4406.html
+- Impact of Geopolitical Sanctions on Commodities 2026 | Lodfy
+  https://lodfy.app/blog/impact-geopolitical-sanctions-commodities-2026
+- https://lawcrafted.com/energy-export-and-import-laws/
+  https://lawcrafted.com/energy-export-and-import-laws
+
+=================================================================
+
+POKEMON: TENTACOOL
+-----------------------------------------------------------------
+Winning bid: ¥1,138,696
+Height: 0.9 m
+Weight: 45.5 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+COMMODITY: Seafood
+COUNTRY: Vietnam
+TRADE STATUS: Import ban under the Marine Mammal Protection Act
+PRICE: Not found
+PRICE BASIS: Not applicable
+CONNECTION: The US seafood import ban under the Marine Mammal Protection Act will impact Vietnam, which is among the major suppliers affected by the ban, reshaping seafood trade flows and compliance requirements starting January 1, 2026.
+SOURCE: https://www.linkedin.com/pulse/us-seafood-import-ban-2026-36-billion-trade-knqmc
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  http://www.differencebetween.info/difference-between-sanction-and-embargo
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  https://differencebetween.info/difference-between-sanction-and-embargo
+- US Seafood Import Ban 2026: $3.6 Billion in Trade Threatened by Marine Mammal Protection Act
+  https://www.linkedin.com/pulse/us-seafood-import-ban-2026-36-billion-trade-knqmc
+
+=================================================================
+
+POKEMON: NIDOQUEEN
+-----------------------------------------------------------------
+Winning bid: ¥1,044,628
+Height: 1.3 m
+Weight: 60 kg
+Ability category: Mineral & Geological
+
+RESEARCH RESULT
+COMMODITY: White Tantalum
+COUNTRY: Japan
+TRADE STATUS: Export restrictions
+PRICE: Not found
+PRICE BASIS: Not specified
+CONNECTION: The Japanese government has designated 35 types of minerals, including rare earth elements and rare metals, as strategic minerals and is stockpiling them through JOGMEC. When demand surges or supply decreases, these strategic minerals are supplied to companies. The government also releases stockpiled amounts to adjust supply levels. According to trade statistics from the Japanese Ministry of Finance, the import price of white tantalum for 2025 was 1.8 times that of the previous year.
+SOURCE: https://www.ajupress.com/view/20261123142470241
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Japan Releases 103.5 Billion Won in Strategic Minerals Amid Export Restrictions | Aju Press
+  https://www.ajupress.com/view/20261123142470241
+- Mineral Commodity Summaries 2026
+  https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf
+- China's Strategic Mineral Export Controls: Recent Legal and Regulatory Developments in 2026 - Lexology
+  https://www.lexology.com/library/detail.aspx?g=1b60a2ec-72c4-41e9-b91d-08d4094133f5
+
+=================================================================
+
+POKEMON: ODDISH
+-----------------------------------------------------------------
+Winning bid: ¥984,196
+Height: 0.5 m
+Weight: 5.4 kg
+Ability category: Agricultural & Botanical
+
+RESEARCH RESULT
+No credible match found. The sources provided do not mention any specific commodity or product related to Agricultural & Botanical with documented import or export restrictions, trade sanctions, embargoes, government seizures, or documented illicit-market activity, nor do they provide a market valuation or documented transaction value closest to JPY 984,196.
+
+Extracted original price: JPY 984,196.00
+Converted price: ¥984,196.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- JAPAN STRENGTHENS IMPORT CONTROLS ON AGRICULTURAL PRODUCTS FROM JULY 29, 2026: KEY PHYTOSANITARY REQUIREMENTS TO NOTE
+  https://vantage-logistics.com.vn/japan-strengthens-import-controls-on-agricultural-products-from-july-29-2026-key-phytosanitary-requirements-to-note-bv825.htm
+- Japan Enacts Landmark Legislation to Block Unauthorized Crop Exports
+  https://streamlinefeed.co.ke/news/japan-enacts-landmark-legislation-to-block-unauthorized-crop-exports
+- Japan's Quantitative Restrictions on the Importation of Agricultural Products
+  https://scholarlycommons.law.case.edu/cgi/viewcontent.cgi?article=1819&context=jil
+
+=================================================================
+
+POKEMON: MACHAMP
+-----------------------------------------------------------------
+Winning bid: ¥960,628
+Height: 1.6 m
+Weight: 130 kg
+Ability category: Structural & Protective
+
+RESEARCH RESULT
+COMMODITY: Certain minerals and metals
+COUNTRY: Japan
+TRADE STATUS: export restrictions on Russia
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Japan expanded its Russia-related export restrictions in October 2026, including certain minerals and metals. The specific transaction value of JPY 960,628 was not documented in the sources.
+SOURCE: https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+Extracted original price: JPY 960,628.00
+Converted price: ¥960,628.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- OECD Inventory of Export Restrictions on Critical Raw Materials 2026 (EN)
+  https://ieu-monitoring.com/wp-content/uploads/2026/04/oecd-critical-raw-materials-april-2026-d5ca8f62-en.pdf
+- Japan: Update on sanction measures against Russia - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+- The Difference between Sanctions and Embargoes | sanctions.io
+  https://www.sanctions.io/blog/the-difference-between-sanctions-and-embargoes
+
+=================================================================
+
+POKEMON: SEADRA
+-----------------------------------------------------------------
+Winning bid: ¥954,016
+Height: 1.2 m
+Weight: 25 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+COMMODITY: Fish and fish products COUNTRY: 240 fisheries from 46 nations TRADE STATUS: import restrictions PRICE: Not found PRICE BASIS: Not found CONNECTION: The Department of Commerce has announced that, starting Jan. 1, 2026, it will prohibit imports of fish and fish products from 240 fisheries from 46 nations that have been denied comparability findings under the Marine Mammal Protection Act. SOURCE: https://www.strtrade.com/trade-news-resources/str-trade-report/september/widespread-seafood-import-restrictions-to-be-imposed-starting-jan-1
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Nance Lou Roy on Facebook: "Japan Japan's shellfish and seafood exports in 2026 face shifting global markets, ongoing trade rest…"
+  https://www.facebook.com/NanceRose/posts/japanjapans-shellfish-and-seafood-exports-in-2026-face-shifting-global-markets-o/38171868049127963
+- Widespread Seafood Import Restrictions to be Imposed Starting Jan. 1 | Sandler, Travis & Rosenberg, P.A.
+  https://www.strtrade.com/trade-news-resources/str-trade-report/september/widespread-seafood-import-restrictions-to-be-imposed-starting-jan-1
+- Frequently Asked Questions - Newly Added | Office of Foreign Assets Control
+  https://ofac.treasury.gov/faqs/added/2026-11-20
+
+=================================================================
+
+POKEMON: VENONAT
+-----------------------------------------------------------------
+Winning bid: ¥937,220
+Height: 1 m
+Weight: 30 kg
+Ability category: Optical & Sensory
+
+RESEARCH RESULT
+COMMODITY: Optical, photographic, cinematographic, measuring, checking, precision, medical or surgical instruments and apparatuses under HS Chapter 90
+COUNTRY: Japan
+TRADE STATUS: export restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Japan has expanded export restrictions on optical instruments under HS Chapter 90 as part of its sanction measures against Russia.
+SOURCE: https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Japan: Update on sanction measures against Russia - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+- Impact of Geopolitical Sanctions on Commodities 2026 | Lodfy
+  https://lodfy.app/blog/impact-geopolitical-sanctions-commodities-2026
+- Embargo vs Sanction: Key Differences in Trade Restrictions
+  https://www.macrocove.com/fundamental/embargo-vs-sanction
+
+=================================================================
+
+POKEMON: STARMIE
+-----------------------------------------------------------------
+Winning bid: ¥908,632
+Height: 1.1 m
+Weight: 80 kg
+Ability category: Optical & Sensory
+
+RESEARCH RESULT
+COMMODITY: Optical instruments under HS Chapter 90
+COUNTRY: Japan
+TRADE STATUS: export restrictions against Russia
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Japan has imposed export restrictions on optical instruments as part of its sanctions against Russia. No specific transaction value matching JPY 908,632 was documented in the sources.
+SOURCE: https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+Extracted original price: JPY 908,632.00
+Converted price: ¥908,632.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- Japan: Update on sanction measures against Russia - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+- Japan: Update on sanction measures against Russia - Lexology
+  https://www.lexology.com/library/detail.aspx?g=5042f6b9-697a-4ee9-824f-14fba9d47223
+- Impact of Geopolitical Sanctions on Commodities 2026 | Lodfy
+  https://lodfy.app/blog/impact-geopolitical-sanctions-commodities-2026
+
+=================================================================
+
+POKEMON: NIDORINO
+-----------------------------------------------------------------
+Winning bid: ¥876,868
+Height: 0.9 m
+Weight: 19.5 kg
+Ability category: Chemical & Industrial
+
+RESEARCH RESULT
+COMMODITY: PFAS substances (Per- and polyfluoroalkyl substances)\nCOUNTRY: Japan\nTRADE STATUS: Comprehensive ban on production, import and use; restrictions on related product imports\nPRICE: Not found\nPRICE BASIS: Not applicable\nCONNECTION: Japan has implemented a comprehensive ban on PFAS substances, affecting electronics and textile industry supply chains\nSOURCE: https://news.chemnet.com/news-4406.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Summary of 2026 Global Import and Export Bans on Energy and Chemical Products - ChemNet
+  https://news.chemnet.com/news-4406.html
+- Japan has included chemical raw materials such as sulfur, benzene, chlorine gas and plastics in its export ban against Russia, which will take effect on October 16. - ChemNet
+  https://news.chemnet.com/news-10516.html
+- Japan adds industrial goods and chemicals to Russia export control list | Global Sanctions
+  https://globalsanctions.com/2026/10/japan-adds-industrial-goods-and-chemicals-to-russia-export-control-list
+
+=================================================================
+
+POKEMON: NIDORINA
+-----------------------------------------------------------------
+Winning bid: ¥817,936
+Height: 0.8 m
+Weight: 20 kg
+Ability category: Chemical & Industrial
+
+RESEARCH RESULT
+COMMODITY: Australian petrochemical
+COUNTRY: Germany
+TRADE STATUS: penalty for shipping to Iran
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Aiotec GmbH, a German company, was penalized $14.5 million for shipping an Australian petrochemical to Iran, illustrating sanctions enforcement.
+SOURCE: https://www.sanctionscanner.com/blog/what-are-sanctions-and-embargoes-1289
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- What Are Sanctions and Embargoes? - Sanction Scanner
+  https://www.sanctionscanner.com/blog/what-are-sanctions-and-embargoes-1289
+- AMLTRIX Framework | OSINT & External Source Verification | AMLTRIX Framework
+  https://framework.amltrix.com/mitigations/M0021-osint-external-source-verification
+- https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2026/09/illicit-trade-in-india-economic-impact-enforcement-challenges-and-the-path-forward.pdf
+  https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2026/09/illicit-trade-in-india-economic-impact-enforcement-challenges-and-the-path-forward.pdf
+
+=================================================================
+
+POKEMON: EXEGGUTOR
+-----------------------------------------------------------------
+Winning bid: ¥796,516
+Height: 2 m
+Weight: 120 kg
+Ability category: Agricultural & Botanical
+
+RESEARCH RESULT
+COMMODITY: Soybeans
+COUNTRY: Japan
+TRADE STATUS: Restrictions on importation
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Japan's protectionist trade policy, particularly in agricultural trade, includes restrictions on the importation of agricultural products, which has been a point of contention with other countries. The sources do not provide a specific documented transaction value closest to JPY 796,516.
+SOURCE: https://scholarlycommons.law.case.edu/cgi/viewcontent.cgi?article=1819&context=jil
+
+Extracted original price: JPY 796,516.00
+Converted price: ¥796,516.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- Agricultural Commodity Trading in 2026
+  https://www.linkedin.com/pulse/agricultural-commodity-trading-2026-dycotrade-ctrm-zf40e
+- Fertilizer and Food Export Restrictions Stir Volatility in Global Agri-Commodity Markets
+  https://commodity-board.com/global-export-curbs-on-fertilizers-and-key-food-staples-raise-new-risks-for-agri-commodity-trade
+- Japan's Quantitative Restrictions on the Importation of Agricultural Products
+  https://scholarlycommons.law.case.edu/cgi/viewcontent.cgi?article=1819&context=jil
+
+=================================================================
+
+POKEMON: DODRIO
+-----------------------------------------------------------------
+Winning bid: ¥781,696
+Height: 1.8 m
+Weight: 85.2 kg
+Ability category: Transportation & Aerospace
+
+RESEARCH RESULT
+COMMODITY: Aviation components
+COUNTRY: Japan
+TRADE STATUS: export restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Japan has imposed export restrictions on aviation components as part of its sanctions against Russia, but no specific transaction value matching JPY 781,696 is documented.
+SOURCE: https://tass.com/world/1596949
+
+Extracted original price: JPY 781,696.00
+Converted price: ¥781,696.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- Japan to ban export of components for aviation, space industry, drones - World - TASS
+  https://tass.com/world/1596949
+- What Are Trade Sanctions and How Do They Affect Businesses?
+  https://www.daeryunlaw.com/us_zh/insights/trade-sanctions-at-aviation-nyc-law
+- Trade Restrictions 2026: Sanctions, Embargoes, Controls
+  https://www.lenzo.ai/blog/trade-restrictions-2026-sanctions-embargoes-export-controls
+
+=================================================================
+
+POKEMON: CHARIZARD
+-----------------------------------------------------------------
+Winning bid: ¥721,696
+Height: 1.7 m
+Weight: 90.5 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: Russian Energy Products COUNTRY: Russia TRADE STATUS: Import ban and sanctions PRICE: Not found PRICE BASIS: Not found CONNECTION: The U.S. has imposed a ban on Russian energy imports and new investment restrictions, including a prohibition on U.S. products capable of producing energy, such as coal, wood, or biofuels, as well as the development, production, generation, transmission, or exchange of power through any means. SOURCE: https://www.bclplaw.com/en-US/events-insights-news/us-further-expands-measures-against-russia-with-additional-import-export-sanctions-restrictions.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Impact of Geopolitical Sanctions on Commodities 2026 | Lodfy
+  https://lodfy.app/blog/impact-geopolitical-sanctions-commodities-2026
+- U.S. Further Expands Measures Against Russia with Additional Import, Export, Sanctions Restrictions | BCLP - Bryan Cave Leighton Paisner
+  https://www.bclplaw.com/en-US/events-insights-news/us-further-expands-measures-against-russia-with-additional-import-export-sanctions-restrictions.html
+- Sanctions Update: November 16, 2026 | Steptoe
+  https://www.steptoe.com/en/news-publications/stepwise-risk-outlook/sanctions-update-november-16-2026.html
+
+=================================================================
+
+POKEMON: HITMONCHAN
+-----------------------------------------------------------------
+Winning bid: ¥687,384
+Height: 1.4 m
+Weight: 50.2 kg
+Ability category: Structural & Protective
+
+RESEARCH RESULT
+No credible match found. The provided sources discuss the differences between embargoes and sanctions but do not document any specific commodity or product related to Structural & Protective with import or export restrictions, trade sanctions, embargoes, government seizures, or documented illicit-market activity, nor do they mention a market valuation or documented transaction value closest to JPY 687,384.
+
+Extracted original price: JPY 687,384.00
+Converted price: ¥687,384.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- What Is an Embargo? How Trade Restrictions Impact Markets
+  https://www.macrocove.com/fundamental/what-is-an-embargo
+- The Difference between Sanctions and Embargoes | sanctions.io
+  https://www.sanctions.io/blog/the-difference-between-sanctions-and-embargoes
+- Embargo vs Sanction: Key Differences in Trade Restrictions
+  https://www.macrocove.com/fundamental/embargo-vs-sanction
+
+=================================================================
+
+POKEMON: CLOYSTER
+-----------------------------------------------------------------
+Winning bid: ¥665,824
+Height: 1.5 m
+Weight: 132.5 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+COMMODITY: Dried seahorse
+COUNTRY: China
+TRADE STATUS: documented seizure
+PRICE: Not found
+PRICE BASIS: Not specified
+CONNECTION: Chinese authorities seized 1.2 tons of smuggled dried seahorse, highlighting illicit trade in seahorses despite international regulations.
+SOURCE: https://www.occrp.org/en/news/chinese-authorities-seize-12t-of-smuggled-dried-seahorse
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- https://openknowledge.fao.org/server/api/core/bitstreams/59c48fcf-1619-41e2-8d09-4f11b0e45a86/content
+  https://openknowledge.fao.org/server/api/core/bitstreams/59c48fcf-1619-41e2-8d09-4f11b0e45a86/content
+- Tuna/Dolphin Embargo Status Update | NOAA Fisheries
+  http://www.nmfs.noaa.gov/national/marine-mammal-protection/tuna-dolphin-embargo-status-update
+- Chinese Authorities Seize 1.2t of Smuggled Dried Seahorse | OCCRP
+  https://www.occrp.org/en/news/chinese-authorities-seize-12t-of-smuggled-dried-seahorse
+
+=================================================================
+
+POKEMON: VENOMOTH
+-----------------------------------------------------------------
+Winning bid: ¥588,724
+Height: 1.5 m
+Weight: 12.5 kg
+Ability category: Optical & Sensory
+
+RESEARCH RESULT
+COMMODITY: Optical, photographic, cinematographic, measuring, checking, precision, medical or surgical instruments and apparatuses and parts and accessories thereof under HS Chapter 90
+COUNTRY: Japan
+TRADE STATUS: export restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Japan has expanded its Russia-related export restrictions to include optical instruments under HS Chapter 90
+SOURCE: https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measure-against-russia
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Japan: Update on sanction measures against Russia - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+- The Difference between Sanctions and Embargoes | sanctions.io
+  https://www.sanctions.io/blog/the-difference-between-sanctions-and-embargoes
+- What Are Sanctions and Embargoes? - Sanction Scanner
+  https://www.sanctionscanner.com/blog/what-are-sanctions-and-embargoes-1289
+
+=================================================================
+
+POKEMON: GEODUDE
+-----------------------------------------------------------------
+Winning bid: ¥535,560
+Height: 0.4 m
+Weight: 20 kg
+Ability category: Mineral & Geological
+
+RESEARCH RESULT
+COMMODITY: Rare Earth Elements COUNTRY: Japan TRADE STATUS: Export restrictions PRICE: Not found PRICE BASIS: Not found CONNECTION: The sources indicate that Japan has been affected by China's export restrictions on rare earth elements, leading to the government's release of strategic minerals to adjust supply levels. SOURCE: https://www.ajupress.com/view/20261123142470241
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Critical Mineral Export Controls: Status and Timeline
+  https://criticalstrategicmetals.com/geopolitics/export-controls-and-restrictions
+- Japan Releases 103.5 Billion Won in Strategic Minerals Amid Export Restrictions | Aju Press
+  https://www.ajupress.com/view/20261123142470241
+- Impact of Geopolitical Sanctions on Commodities 2026 | Lodfy
+  https://lodfy.app/blog/impact-geopolitical-sanctions-commodities-2026
+
+=================================================================
+
+POKEMON: VOLTORB
+-----------------------------------------------------------------
+Winning bid: ¥520,504
+Height: 0.5 m
+Weight: 10.4 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: PFAS substances (117 PFAS substances in total) COUNTRY: Japan TRADE STATUS: Comprehensive ban on production, import and use; restrictions on related product imports PRICE: Not found PRICE BASIS: Not found CONNECTION: Japan has implemented a comprehensive ban on production, import, and use of 117 PFAS substances, affecting electronics and textile industry supply chains. SOURCE: https://news.chemnet.com/news-4406.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Summary of 2026 Global Import and Export Bans on Energy and Chemical Products - ChemNet
+  https://news.chemnet.com/news-4406.html
+- Impact of Geopolitical Sanctions on Commodities 2026 | Lodfy
+  https://lodfy.app/blog/impact-geopolitical-sanctions-commodities-2026
+- https://lawcrafted.com/energy-export-and-import-laws/
+  https://lawcrafted.com/energy-export-and-import-laws
+
+=================================================================
+
+POKEMON: BUTTERFREE
+-----------------------------------------------------------------
+Winning bid: ¥520,296
+Height: 1.1 m
+Weight: 32 kg
+Ability category: Biological & Pharmaceutical
+
+RESEARCH RESULT
+COMMODITY: Biologicals
+COUNTRY: Japan
+TRADE STATUS: Import restrictions
+PRICE: Not found
+PRICE BASIS: Not applicable
+CONNECTION: Japan has specific import regulations for biological products, including pharmaceuticals, which require necessary permits and inspections by relevant agencies.
+SOURCE: https://www.gistnet.com/cidb-sample/sa-jp.importproduct.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  http://www.differencebetween.info/difference-between-sanction-and-embargo
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  https://differencebetween.info/difference-between-sanction-and-embargo
+- Japan: Import (product-based)
+  https://www.gistnet.com/cidb-sample/sa-jp.importproduct.html
+
+=================================================================
+
+POKEMON: HYPNO
+-----------------------------------------------------------------
+Winning bid: ¥503,656
+Height: 1.6 m
+Weight: 75.6 kg
+Ability category: Biological & Pharmaceutical
+
+RESEARCH RESULT
+COMMODITY: Captagon
+COUNTRY: Near and Middle East
+TRADE STATUS: documented illicit trade
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: The UNODC World Drug Report 2026 Data Portal documents a significant share of global Captagon seizures in the Near and Middle East, primarily linked to production in Syria and Lebanon.
+SOURCE: https://www.jafaj.net/cannabis-and-drugs-of-choice-in-mena
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Trade in Counterfeit Pharmaceutical Products
+  https://www.oecd.org/content/dam/oecd/en/publications/reports/2020/03/trade-in-counterfeit-pharmaceutical-products_9404e892/a7c7e054-en.pdf
+- AMLTRIX Framework | OSINT & External Source Verification | AMLTRIX Framework
+  https://framework.amltrix.com/mitigations/M0021-osint-external-source-verification
+- CANNABIS AND DRUGS IN MENA – JaFaJ
+  https://www.jafaj.net/cannabis-and-drugs-of-choice-in-mena
+
+=================================================================
+
+POKEMON: BLASTOISE
+-----------------------------------------------------------------
+Winning bid: ¥495,856
+Height: 1.6 m
+Weight: 85.5 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+No credible match found. The provided sources do not document a specific commodity or product related to Marine & Aquatic with import or export restrictions, trade sanctions, embargoes, government seizures, or documented illicit-market activity, nor do they provide a market valuation or documented transaction value closest to JPY 495,856.
+
+Extracted original price: JPY 495,856.00
+Converted price: ¥495,856.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- AMLTRIX Framework | OSINT & External Source Verification | AMLTRIX Framework
+  https://framework.amltrix.com/mitigations/M0021-osint-external-source-verification
+- What Are Sanctions and Embargoes? - Sanction Scanner
+  https://www.sanctionscanner.com/blog/what-are-sanctions-and-embargoes-1289
+- Embargo vs Sanction: Key Differences in Trade Restrictions
+  https://www.macrocove.com/fundamental/embargo-vs-sanction
+
+=================================================================
+
+POKEMON: DROWZEE
+-----------------------------------------------------------------
+Winning bid: ¥491,632
+Height: 1 m
+Weight: 32.4 kg
+Ability category: Biological & Pharmaceutical
+
+RESEARCH RESULT
+COMMODITY: Biologicals
+COUNTRY: Japan
+TRADE STATUS: Import restrictions
+PRICE: Not found
+PRICE BASIS: Not applicable
+CONNECTION: Japan has specific import regulations for biological products, including pharmaceuticals, which require permits and inspections by relevant agencies.
+SOURCE: https://www.gistnet.com/cidb-sample/sa-jp.importproduct.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  http://www.differencebetween.info/difference-between-sanction-and-embargo
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  https://differencebetween.info/difference-between-sanction-and-embargo
+- Japan: Import (product-based)
+  https://www.gistnet.com/cidb-sample/sa-jp.importproduct.html
+
+=================================================================
+
+POKEMON: ELECTRODE
+-----------------------------------------------------------------
+Winning bid: ¥439,648
+Height: 1.2 m
+Weight: 66.6 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: PFAS substances (specifically PFHxS) COUNTRY: Japan TRADE STATUS: Comprehensive ban on production, import and use; restrictions on related product imports PRICE: Not found PRICE BASIS: Not found CONNECTION: Japan has implemented a comprehensive ban on production, import, and use of 117 PFAS substances, including PFHxS, affecting electronics and textile industry supply chains. SOURCE: https://news.chemnet.com/news-4406.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Summary of 2026 Global Import and Export Bans on Energy and Chemical Products - ChemNet
+  https://news.chemnet.com/news-4406.html
+- Impact of Geopolitical Sanctions on Commodities 2026 | Lodfy
+  https://lodfy.app/blog/impact-geopolitical-sanctions-commodities-2026
+- https://lawcrafted.com/energy-export-and-import-laws/
+  https://lawcrafted.com/energy-export-and-import-laws
+
+=================================================================
+
+POKEMON: ELECTABUZZ
+-----------------------------------------------------------------
+Winning bid: ¥409,556
+Height: 1.1 m
+Weight: 30 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: Uranium COUNTRY: Russia TRADE STATUS: UK and EU sanctions on import, acquisition, supply, delivery, financing, insurance, brokering, and technical assistance relating to Russian-origin uranium PRICE: Not found PRICE BASIS: Not found CONNECTION: UK and EU sanctions restrict the import and supply of Russian-origin uranium to third countries. SOURCE: https://www.hilldickinson.com/our-view/articles/uk-and-eu-sanctions-analysis-for-uranium-cargo-voyages-between-russia-and-third-countries
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- TradeTech – Uranium Prices & Analysis since 1968
+  https://www.uranium.info/trade_restrictions.php
+- Uranium cargo voyages between Russia and third countries | Hill Dickinson
+  https://www.hilldickinson.com/our-view/articles/uk-and-eu-sanctions-analysis-for-uranium-cargo-voyages-between-russia-and-third-countries
+- Uranium (market)
+  https://tadviser.com/index.php/Article:Uranium_(market)
+
+=================================================================
+
+POKEMON: CLEFABLE
+-----------------------------------------------------------------
+Winning bid: ¥390,148
+Height: 1.3 m
+Weight: 40 kg
+Ability category: Specialty & Advanced Materials
+
+RESEARCH RESULT
+COMMODITY: ASML Holding N.V.'s Extreme Ultraviolet (EUV) lithography machines COUNTRY: China TRADE STATUS: US ban on selling advanced equipment to China PRICE: Not found PRICE BASIS: Not found CONNECTION: The US has banned ASML Holding N.V. from selling its advanced EUV lithography machines to China since 2022. SOURCE: https://finance.yahoo.com/news/28-embargoed-sanctioned-countries-us-220854893.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- 28 Embargoed and Sanctioned Countries by the US
+  https://finance.yahoo.com/news/28-embargoed-sanctioned-countries-us-220854893.html
+- US imposes sanctions on Congolese militia and mining entities over illicit minerals trade
+  https://finance.yahoo.com/news/us-imposes-sanctions-congolese-militia-093010709.html
+- Raiffeisen Bank International-Linked Customs Records Show $1.19 Billion in Trade Matching Sanctions and Export-Control Restrictions While €12.6 Billion Remains Trapped in Russia – Grizzly Research LLC
+  https://grizzlyreports.com/rbi#billion
+
+=================================================================
+
+POKEMON: RATICATE
+-----------------------------------------------------------------
+Winning bid: ¥365,632
+Height: 0.7 m
+Weight: 18.5 kg
+Ability category: Biological & Pharmaceutical
+
+RESEARCH RESULT
+COMMODITY: Retatrutide
+COUNTRY: Global
+TRADE STATUS: documented illicit trade
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Retatrutide has been documented in illicit drug market enforcement actions, indicating its involvement in unauthorized pharmaceutical markets.
+SOURCE: https://www.chemicalsblog.com/zh/blog/ranking-2026s-notable-illicit-drug-market-enforcement-actions-retatrutide-joins-the-list
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- 2026 Illicit Drug Enforcement: Retatrutide & Pharma Market Actions | ChemicalsBlog.com
+  https://www.chemicalsblog.com/zh/blog/ranking-2026s-notable-illicit-drug-market-enforcement-actions-retatrutide-joins-the-list
+- Export Controls, Pharmaceutical Industry, China | JD Supra
+  https://www.jdsupra.com/topics/export-controls/pharmaceutical-industry/china
+- The Impact of Global Trade on the Life Sciences Sector | Bennett Jones
+  https://www.bennettjones.com/Insights/Blogs/2026/05/The-Impact-of-Global-Trade-on-the-Life-Sciences-Sector
+
+=================================================================
+
+POKEMON: NIDOKING
+-----------------------------------------------------------------
+Winning bid: ¥298,900
+Height: 1.4 m
+Weight: 62 kg
+Ability category: Mineral & Geological
+
+RESEARCH RESULT
+COMMODITY: White Tantalum
+COUNTRY: Japan
+TRADE STATUS: Export restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: The Japanese government has designated 35 types of minerals, including rare earth elements and rare metals, as strategic minerals and is stockpiling them through JOGMEC. The import price of white tantalum for 2025 was 1.8 times that of the previous year.
+SOURCE: https://www.ajupress.com/view/20261123142470241
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Japan Releases 103.5 Billion Won in Strategic Minerals Amid Export Restrictions | Aju Press
+  https://www.ajupress.com/view/20261123142470241
+- Mineral Commodity Summaries 2026
+  https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf
+- China's Strategic Mineral Export Controls: Recent Legal and Regulatory Developments in 2026 - Lexology
+  https://www.lexology.com/library/detail.aspx?g=1b60a2ec-72c4-41e9-b91d-08d4094133f5
+
+=================================================================
+
+POKEMON: PIKACHU
+-----------------------------------------------------------------
+Winning bid: ¥292,552
+Height: 0.4 m
+Weight: 6 kg
+Ability category: Energy & Electrical
+
+RESEARCH RESULT
+COMMODITY: Russian Energy Products
+COUNTRY: Russia
+TRADE STATUS: Ban on imports and new investment restrictions
+PRICE: Not found
+PRICE BASIS: Not applicable
+CONNECTION: The U.S. has imposed a ban on Russian energy imports and new investment restrictions in Russia’s energy sector, including power generation and transmission, effective immediately.
+SOURCE: https://www.bclplaw.com/en-US/events-insights-news/us-further-expands-measures-against-russia-with-additional-import-export-sanctions-restrictions.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Impact of Geopolitical Sanctions on Commodities 2026 | Lodfy
+  https://lodfy.app/blog/impact-geopolitical-sanctions-commodities-2026
+- 2026 Global Trade Restrictions: Energy Equipment Import Impact
+  https://www.hantecorg.com/news/Regulations/What-global-trade-restrictions-introduced-in-2026-mean-for-energy-sector-equipment-importers.html
+- U.S. Further Expands Measures Against Russia with Additional Import, Export, Sanctions Restrictions | BCLP - Bryan Cave Leighton Paisner
+  https://www.bclplaw.com/en-US/events-insights-news/us-further-expands-measures-against-russia-with-additional-import-export-sanctions-restrictions.html
+
+=================================================================
+
+POKEMON: DODUO
+-----------------------------------------------------------------
+Winning bid: ¥290,756
+Height: 1.4 m
+Weight: 39.2 kg
+Ability category: Transportation & Aerospace
+
+RESEARCH RESULT
+COMMODITY: SALW (Small Arms and Light Weapons)
+COUNTRY: Colombia, Mexico, Peru, Venezuela
+TRADE STATUS: illicit trade
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: The DEA states that Emerald Clipper’s focus on air transportation has led to the seizure of approximately 160 aircraft valued at over $200 million that were owned or otherwise used by major drug organizations in Colombia, Mexico, Peru, and Venezuela.
+SOURCE: https://www.sipri.org/sites/default/files/files/PP/SIPRIPP24.pdf
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Air Transport and Destabilizing Commodity Flows, SIPRI Policy Paper no. 24
+  https://www.sipri.org/sites/default/files/files/PP/SIPRIPP24.pdf
+- AMLTRIX Framework | OSINT & External Source Verification | AMLTRIX Framework
+  https://framework.amltrix.com/mitigations/M0021-osint-external-source-verification
+- What Are Sanctions? Meaning, Types & Economic Sanctions
+  https://checklynx.com/en/resources/knowledge-base/types-of-sanctions-and-related-restrictions
+
+=================================================================
+
+POKEMON: NIDORAN-F
+-----------------------------------------------------------------
+Winning bid: ¥260,320
+Height: 0.4 m
+Weight: 7 kg
+Ability category: Unclassified
+
+RESEARCH RESULT
+COMMODITY: Gold
+COUNTRY: Hong Kong
+TRADE STATUS: documented illicit trade
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Hong Kong Customs reported on March 5, 2026, that it had intercepted approximately 168 kilograms of suspected gold sheets and 285 kilograms of suspected silver sheets in two outbound air-cargo cases, indicating illicit trade.
+SOURCE: https://www.facebook.com/ianmc1255/posts/the-golden-backdoor-investigating-illicit-gold-flows-into-chinarussian-sanctions/122239714964310467
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Jack Straw on Facebook: "The Golden Backdoor: Investigating Illicit Gold Flows into China Russian sanctions, African conflict…"
+  https://www.facebook.com/ianmc1255/posts/the-golden-backdoor-investigating-illicit-gold-flows-into-chinarussian-sanctions/122239714964310467
+- Japan: Update on sanction measures against Russia - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+- The import and export of various commodities have been banned! Quick look! | SINOBTD Insights
+  https://www.sinobtd.com/news/8811.html
+
+=================================================================
+
+POKEMON: KANGASKHAN
+-----------------------------------------------------------------
+Winning bid: ¥250,504
+Height: 2.2 m
+Weight: 80 kg
+Ability category: Biological & Pharmaceutical
+
+RESEARCH RESULT
+COMMODITY: medical instruments
+COUNTRY: Japan
+TRADE STATUS: export restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Japan has imposed export restrictions on certain medical instruments as part of its sanction measures against Russia, requiring export approval for these items.
+SOURCE: https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Japan - Prohibited & Restricted Imports
+  https://www.trade.gov/country-commercial-guides/japan-prohibited-restricted-imports#main-content
+- United Kingdom: Government revises the list of medicines subject to export restrictions (November 2026) - Global Trade Alert
+  https://globaltradealert.org/state-act/102011-united-kingdom-government-revises-the-list-of-medicines-subject-to-export-restrictions-november-2026
+- Japan: Update on sanction measures against Russia - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+=================================================================
+
+POKEMON: CATERPIE
+-----------------------------------------------------------------
+Winning bid: ¥186,388
+Height: 0.3 m
+Weight: 2.9 kg
+Ability category: Biological & Pharmaceutical
+
+RESEARCH RESULT
+COMMODITY: Pharmaceuticals
+COUNTRY: Japan
+TRADE STATUS: import restrictions
+PRICE: Not found
+PRICE BASIS: Not found
+CONNECTION: Japan imposes restrictions on the sale or use of certain products including pharmaceuticals, with private importation permitted for personal use or consumption within a permitted scope.
+SOURCE: https://www.trade.gov/country-commercial-guides/japan-prohibited-restricted-imports#main-content
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Japan - Prohibited & Restricted Imports
+  https://www.trade.gov/country-commercial-guides/japan-prohibited-restricted-imports#main-content
+- United Kingdom: Government revises the list of medicines subject to export restrictions (November 2026) - Global Trade Alert
+  https://globaltradealert.org/state-act/102011-united-kingdom-government-revises-the-list-of-medicines-subject-to-export-restrictions-november-2026
+- Japan: Update on sanction measures against Russia - Global Sanctions and Export Controls Blog
+  https://sanctionsnews.bakermckenzie.com/japan-update-on-sanction-measures-against-russia
+
+=================================================================
+
+POKEMON: AERODACTYL
+-----------------------------------------------------------------
+Winning bid: ¥184,984
+Height: 1.8 m
+Weight: 59 kg
+Ability category: Transportation & Aerospace
+
+RESEARCH RESULT
+No credible match found. The provided sources discuss trade sanctions, export controls, and enforcement actions in relation to aviation transactions and sanctions evasion schemes but do not document specific commodities or products with import or export restrictions, trade sanctions, embargoes, government seizures, or illicit-market activity, nor do they provide a market valuation or documented transaction value closest to JPY 184,984.
+
+Extracted original price: JPY 184,984.00
+Converted price: ¥184,984.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- What Are Trade Sanctions and How Do They Affect Businesses?
+  https://www.daeryunlaw.com/us_zh/insights/trade-sanctions-at-aviation-nyc-law
+- The Guide to Sanctions - Seventh Edition - Overall regulatory regime in Japan and enforcement actions against sanctions evasion schemes - Global Investigations Review
+  https://globalinvestigationsreview.com/guide/the-guide-sanctions/seventh-edition/article/overall-regulatory-regime-in-japan-and-enforcement-actions-against-sanctions-evasion-schemes
+- Japan — Sanctions & Embargoes — bifrostindex
+  https://bifrostindex.ai/guides/japan/sanctions-and-embargoes
+
+=================================================================
+
+POKEMON: SLOWPOKE
+-----------------------------------------------------------------
+Winning bid: ¥147,696
+Height: 1.2 m
+Weight: 36 kg
+Ability category: Biological & Pharmaceutical
+
+RESEARCH RESULT
+No credible match found. The provided sources do not mention any specific commodity or product related to Biological & Pharmaceutical with documented import or export restrictions, trade sanctions, embargoes, government seizures, or documented illicit-market activity, nor do they provide a market valuation or documented transaction value closest to JPY 147,696. The sources mainly discuss the differences between sanctions and embargoes and Japan's future requirements for biological product shipments starting from April 2027.
+
+Extracted original price: JPY 147,696.00
+Converted price: ¥147,696.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  http://www.differencebetween.info/difference-between-sanction-and-embargo
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  https://differencebetween.info/difference-between-sanction-and-embargo
+- Japan Requires Import Permits and Full Dossiers for Every Biological Product Shipment from 1 April 2027 – HS Code Match News
+  https://hscodematch.com/news/japan-updates-biological-products-safety-and-quality-standards
+
+=================================================================
+
+POKEMON: POLIWHIRL
+-----------------------------------------------------------------
+Winning bid: ¥100,916
+Height: 1 m
+Weight: 20 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+COMMODITY: Tuna
+COUNTRY: Japan
+TRADE STATUS: Import restriction based on the Japan Coastal Fishery Act
+PRICE: Not found
+PRICE BASIS: Not specified
+CONNECTION: Japan has imposed import restrictions on tuna from certain fishing methods that do not meet its conservation standards, including a ban on certain fishing methods starting from January 1, 2026.
+SOURCE: https://www.maff.go.jp/j/shokusan/export/attach/pdf/us_mmpa-4.pdf
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  http://www.differencebetween.info/difference-between-sanction-and-embargo
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  https://differencebetween.info/difference-between-sanction-and-embargo
+- ⽶国海産ほ乳類保護法に基づく ⽔産物の輸⼊規制について
+  https://www.maff.go.jp/j/shokusan/export/attach/pdf/us_mmpa-4.pdf
+
+=================================================================
+
+POKEMON: WIGGLYTUFF
+-----------------------------------------------------------------
+Winning bid: ¥93,960
+Height: 1 m
+Weight: 12 kg
+Ability category: Specialty & Advanced Materials
+
+RESEARCH RESULT
+COMMODITY: Gallium
+COUNTRY: China
+TRADE STATUS: Export restrictions
+PRICE: Not found
+PRICE BASIS: Not specified
+CONNECTION: The sources document China's export restrictions on gallium, leading to a significant price increase from $300 to $3,050 per kilogram, which is approximately 450,000 Japanese yen. The price increase is not directly matched to JPY 93,960, but the context of the restriction and its impact on gallium's market is clear.
+SOURCE: https://note.com/hirokimiyano/n/n80640431b3b5?hl=en
+
+Extracted original price: JPY 93,960.00
+Converted price: ¥93,960.00
+Difference from winning bid: 0.00%
+Price comparison: Excellent price match
+
+SOURCE LINKS
+- Gallium Up 9x in 3 Years to $3,050 per Kilo: The Reality of 'Decoupling from China' After 3 Years of Rare Metal Restrictions｜宮野宏樹
+  https://note.com/hirokimiyano/n/n80640431b3b5?hl=en
+- Three years of rare metal controls: why gallium cannot be sourced away from China, and where the alternatives actually stand | TIMEWELL Inc.
+  https://timewell.jp/en/columns/gallium-germanium-china-dependence-alternatives
+- Rare Earths Elements in High-Tech Industries: Market Analysis and Forecasts amid China's Trade Embargo
+  https://www.prnewswire.com/news-releases/rare-earths-elements-in-high-tech-industries-market-analysis-and-forecasts-amid-chinas-trade-embargo-300025556.html
+
+=================================================================
+
+POKEMON: EKANS
+-----------------------------------------------------------------
+Winning bid: ¥80,116
+Height: 2 m
+Weight: 6.9 kg
+Ability category: Biological & Pharmaceutical
+
+RESEARCH RESULT
+COMMODITY: Pharmaceuticals
+COUNTRY: United States
+TRADE STATUS: Export restrictions and sanctions
+PRICE: Not found
+PRICE BASIS: Not applicable
+CONNECTION: On April 2, 2026, the U.S. administration issued a proclamation disclosing the results of the Department of Commerce Section 232 investigations, stating that imports of patented pharmaceuticals threaten to impair national security and economy, leading to a 100% ad valorem tariff on imports of pharmaceuticals listed in the proclamation. 
+SOURCE: https://www.bennettjones.com/Insights/Blogs/2026/05/The-Impact-of-Global-Trade-on-the-Life-Sciences-Sector
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Export Controls, Pharmaceutical Industry, China | JD Supra
+  https://www.jdsupra.com/topics/export-controls/pharmaceutical-industry/china
+- Japan: Further sanctions in response to the Russian invasion of Ukraine, including an expanded ban on exports of industrial goods (October 2026) - Global Trade Alert
+  https://globaltradealert.org/state-act/101135-japan-further-sanctions-in-response-to-the-russian-invasion-of-ukraine-including-an-expanded-ban-on-exports-of-industrial-goods-october-2026
+- The Impact of Global Trade on the Life Sciences Sector | Bennett Jones
+  https://www.bennettjones.com/Insights/Blogs/2026/05/The-Impact-of-Global-Trade-on-the-Life-Sciences-Sector
+
+=================================================================
+
+POKEMON: KABUTO
+-----------------------------------------------------------------
+Winning bid: ¥24,136
+Height: 0.5 m
+Weight: 11.5 kg
+Ability category: Marine & Aquatic
+
+RESEARCH RESULT
+COMMODITY: Tuna
+COUNTRY: Japan
+TRADE STATUS: Import restriction based on the Marine Mammal Protection Act
+PRICE: Not found
+PRICE BASIS: Not applicable
+CONNECTION: Japan has imposed import restrictions on tuna based on the Marine Mammal Protection Act, classifying fishing methods into those that pose no risk to marine mammals and those that do, with the latter facing a ban starting from January 1, 2026.
+SOURCE: https://www.maff.go.jp/j/shokusan/export/attach/pdf/us_mmpa-4.pdf
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  http://www.differencebetween.info/difference-between-sanction-and-embargo
+- Difference between Sanction and Embargo | Sanction vs Embargo
+  https://differencebetween.info/difference-between-sanction-and-embargo
+- ⽶国海産ほ乳類保護法に基づく ⽔産物の輸⼊規制について
+  https://www.maff.go.jp/j/shokusan/export/attach/pdf/us_mmpa-4.pdf
+
+=================================================================
+
+POKEMON: KOFFING
+-----------------------------------------------------------------
+Winning bid: ¥1,672
+Height: 0.6 m
+Weight: 1 kg
+Ability category: Chemical & Industrial
+
+RESEARCH RESULT
+COMMODITY: PFAS substances (117 PFAS substances in total) COUNTRY: Japan TRADE STATUS: Comprehensive ban on production, import and use; restrictions on related product imports PRICE: Not found PRICE BASIS: Not found CONNECTION: Japan has implemented a comprehensive ban on production, import, and use of 117 PFAS substances, affecting electronics and textile industry supply chains. SOURCE: https://news.chemnet.com/news-4406.html
+
+Extracted price: No reliable numeric price identified
+
+SOURCE LINKS
+- Summary of 2026 Global Import and Export Bans on Energy and Chemical Products - ChemNet
+  https://news.chemnet.com/news-4406.html
+- Japan has included chemical raw materials such as sulfur, benzene, chlorine gas and plastics in its export ban against Russia, which will take effect on October 16. - ChemNet
+  https://news.chemnet.com/news-10516.html
+- Japan adds industrial goods and chemicals to Russia export control list | Global Sanctions
+  https://globalsanctions.com/2026/10/japan-adds-industrial-goods-and-chemicals-to-russia-export-control-list
+
+=================================================================
+

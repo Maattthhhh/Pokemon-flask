@@ -1,0 +1,698 @@
+[
+  {
+    "auction_created_at": "2026-12-06 03:11:20",
+    "number_of_bids": 188,
+    "pokemon_id": 63,
+    "pokemon_name": "abra",
+    "starting_bid": 880444,
+    "winning_bid": 2228632
+  },
+  {
+    "auction_created_at": "2026-12-07 04:24:20",
+    "number_of_bids": 76,
+    "pokemon_id": 142,
+    "pokemon_name": "aerodactyl",
+    "starting_bid": 82214,
+    "winning_bid": 184984
+  },
+  {
+    "auction_created_at": "2026-12-08 04:48:41",
+    "number_of_bids": 162,
+    "pokemon_id": 24,
+    "pokemon_name": "arbok",
+    "starting_bid": 745657,
+    "winning_bid": 2869828
+  },
+  {
+    "auction_created_at": "2026-12-09 15:27:36",
+    "number_of_bids": 164,
+    "pokemon_id": 59,
+    "pokemon_name": "arcanine",
+    "starting_bid": 525525,
+    "winning_bid": 1576576
+  },
+  {
+    "auction_created_at": "2026-12-06 04:56:53",
+    "number_of_bids": 170,
+    "pokemon_id": 15,
+    "pokemon_name": "beedrill",
+    "starting_bid": 957818,
+    "winning_bid": 1436728
+  },
+  {
+    "auction_created_at": "2026-12-06 01:43:15",
+    "number_of_bids": 120,
+    "pokemon_id": 9,
+    "pokemon_name": "blastoise",
+    "starting_bid": 495856,
+    "winning_bid": 495856
+  },
+  {
+    "auction_created_at": "2026-12-07 04:07:57",
+    "number_of_bids": 167,
+    "pokemon_id": 1,
+    "pokemon_name": "bulbasaur",
+    "starting_bid": 667625,
+    "winning_bid": 8555272
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:10",
+    "number_of_bids": 45,
+    "pokemon_id": 12,
+    "pokemon_name": "butterfree",
+    "starting_bid": 520296,
+    "winning_bid": 520296
+  },
+  {
+    "auction_created_at": "2026-12-08 04:48:42",
+    "number_of_bids": 148,
+    "pokemon_id": 10,
+    "pokemon_name": "caterpie",
+    "starting_bid": 62129,
+    "winning_bid": 186388
+  },
+  {
+    "auction_created_at": "2026-12-09 15:27:40",
+    "number_of_bids": 71,
+    "pokemon_id": 113,
+    "pokemon_name": "chansey",
+    "starting_bid": 585449,
+    "winning_bid": 4445764
+  },
+  {
+    "auction_created_at": "2026-12-07 04:26:56",
+    "number_of_bids": 68,
+    "pokemon_id": 6,
+    "pokemon_name": "charizard",
+    "starting_bid": 481130,
+    "winning_bid": 721696
+  },
+  {
+    "auction_created_at": "2026-12-07 04:07:58",
+    "number_of_bids": 110,
+    "pokemon_id": 4,
+    "pokemon_name": "charmander",
+    "starting_bid": 638475,
+    "winning_bid": 2873140
+  },
+  {
+    "auction_created_at": "2026-12-08 04:52:59",
+    "number_of_bids": 166,
+    "pokemon_id": 36,
+    "pokemon_name": "clefable",
+    "starting_bid": 57799,
+    "winning_bid": 390148
+  },
+  {
+    "auction_created_at": "2026-12-08 04:49:00",
+    "number_of_bids": 186,
+    "pokemon_id": 91,
+    "pokemon_name": "cloyster",
+    "starting_bid": 221941,
+    "winning_bid": 665824
+  },
+  {
+    "auction_created_at": "2026-12-09 09:37:59",
+    "number_of_bids": 121,
+    "pokemon_id": 50,
+    "pokemon_name": "diglett",
+    "starting_bid": 992683,
+    "winning_bid": 4467076
+  },
+  {
+    "auction_created_at": "2026-12-07 03:54:57",
+    "number_of_bids": 162,
+    "pokemon_id": 85,
+    "pokemon_name": "dodrio",
+    "starting_bid": 781696,
+    "winning_bid": 781696
+  },
+  {
+    "auction_created_at": "2026-12-08 04:48:53",
+    "number_of_bids": 70,
+    "pokemon_id": 84,
+    "pokemon_name": "doduo",
+    "starting_bid": 290756,
+    "winning_bid": 290756
+  },
+  {
+    "auction_created_at": "2026-12-07 04:26:59",
+    "number_of_bids": 186,
+    "pokemon_id": 96,
+    "pokemon_name": "drowzee",
+    "starting_bid": 218502,
+    "winning_bid": 491632
+  },
+  {
+    "auction_created_at": "2026-12-09 15:27:41",
+    "number_of_bids": 143,
+    "pokemon_id": 133,
+    "pokemon_name": "eevee",
+    "starting_bid": 444110,
+    "winning_bid": 9603664
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:10",
+    "number_of_bids": 74,
+    "pokemon_id": 23,
+    "pokemon_name": "ekans",
+    "starting_bid": 23737,
+    "winning_bid": 80116
+  },
+  {
+    "auction_created_at": "2026-12-06 04:56:51",
+    "number_of_bids": 174,
+    "pokemon_id": 125,
+    "pokemon_name": "electabuzz",
+    "starting_bid": 409556,
+    "winning_bid": 409556
+  },
+  {
+    "auction_created_at": "2026-12-09 09:37:59",
+    "number_of_bids": 210,
+    "pokemon_id": 101,
+    "pokemon_name": "electrode",
+    "starting_bid": 57895,
+    "winning_bid": 439648
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:08",
+    "number_of_bids": 45,
+    "pokemon_id": 103,
+    "pokemon_name": "exeggutor",
+    "starting_bid": 531010,
+    "winning_bid": 796516
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:10",
+    "number_of_bids": 47,
+    "pokemon_id": 22,
+    "pokemon_name": "fearow",
+    "starting_bid": 354569,
+    "winning_bid": 1795012
+  },
+  {
+    "auction_created_at": "2026-12-06 01:43:16",
+    "number_of_bids": 76,
+    "pokemon_id": 94,
+    "pokemon_name": "gengar",
+    "starting_bid": 569371,
+    "winning_bid": 9728260
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:09",
+    "number_of_bids": 164,
+    "pokemon_id": 74,
+    "pokemon_name": "geodude",
+    "starting_bid": 535560,
+    "winning_bid": 535560
+  },
+  {
+    "auction_created_at": "2026-12-07 14:28:30",
+    "number_of_bids": 211,
+    "pokemon_id": 44,
+    "pokemon_name": "gloom",
+    "starting_bid": 739436,
+    "winning_bid": 3158512
+  },
+  {
+    "auction_created_at": "2026-12-07 03:54:58",
+    "number_of_bids": 126,
+    "pokemon_id": 76,
+    "pokemon_name": "golem",
+    "starting_bid": 954168,
+    "winning_bid": 2579200
+  },
+  {
+    "auction_created_at": "2026-12-06 17:03:49",
+    "number_of_bids": 231,
+    "pokemon_id": 88,
+    "pokemon_name": "grimer",
+    "starting_bid": 450523,
+    "winning_bid": 4871176
+  },
+  {
+    "auction_created_at": "2026-12-06 01:11:45",
+    "number_of_bids": 154,
+    "pokemon_id": 58,
+    "pokemon_name": "growlithe",
+    "starting_bid": 695083,
+    "winning_bid": 3127876
+  },
+  {
+    "auction_created_at": "2026-12-07 14:28:31",
+    "number_of_bids": 79,
+    "pokemon_id": 107,
+    "pokemon_name": "hitmonchan",
+    "starting_bid": 687384,
+    "winning_bid": 687384
+  },
+  {
+    "auction_created_at": "2026-12-08 04:48:51",
+    "number_of_bids": 63,
+    "pokemon_id": 97,
+    "pokemon_name": "hypno",
+    "starting_bid": 447692,
+    "winning_bid": 503656
+  },
+  {
+    "auction_created_at": "2026-12-06 04:56:49",
+    "number_of_bids": 193,
+    "pokemon_id": 2,
+    "pokemon_name": "ivysaur",
+    "starting_bid": 780738,
+    "winning_bid": 9496744
+  },
+  {
+    "auction_created_at": "2026-12-07 03:54:56",
+    "number_of_bids": 175,
+    "pokemon_id": 135,
+    "pokemon_name": "jolteon",
+    "starting_bid": 828385,
+    "winning_bid": 4717924
+  },
+  {
+    "auction_created_at": "2026-12-06 04:56:53",
+    "number_of_bids": 53,
+    "pokemon_id": 140,
+    "pokemon_name": "kabuto",
+    "starting_bid": 3177,
+    "winning_bid": 24136
+  },
+  {
+    "auction_created_at": "2026-12-10 00:51:20",
+    "number_of_bids": 141,
+    "pokemon_id": 14,
+    "pokemon_name": "kakuna",
+    "starting_bid": 627085,
+    "winning_bid": 1881256
+  },
+  {
+    "auction_created_at": "2026-12-08 04:49:01",
+    "number_of_bids": 214,
+    "pokemon_id": 115,
+    "pokemon_name": "kangaskhan",
+    "starting_bid": 26278,
+    "winning_bid": 250504
+  },
+  {
+    "auction_created_at": "2026-12-06 17:03:46",
+    "number_of_bids": 42,
+    "pokemon_id": 109,
+    "pokemon_name": "koffing",
+    "starting_bid": 1672,
+    "winning_bid": 1672
+  },
+  {
+    "auction_created_at": "2026-12-08 04:48:42",
+    "number_of_bids": 56,
+    "pokemon_id": 98,
+    "pokemon_name": "krabby",
+    "starting_bid": 861125,
+    "winning_bid": 2583376
+  },
+  {
+    "auction_created_at": "2026-12-07 04:27:00",
+    "number_of_bids": 121,
+    "pokemon_id": 131,
+    "pokemon_name": "lapras",
+    "starting_bid": 976695,
+    "winning_bid": 6592696
+  },
+  {
+    "auction_created_at": "2026-12-08 04:49:00",
+    "number_of_bids": 97,
+    "pokemon_id": 68,
+    "pokemon_name": "machamp",
+    "starting_bid": 640418,
+    "winning_bid": 960628
+  },
+  {
+    "auction_created_at": "2026-12-06 03:41:02",
+    "number_of_bids": 87,
+    "pokemon_id": 129,
+    "pokemon_name": "magikarp",
+    "starting_bid": 733790,
+    "winning_bid": 3714820
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:11",
+    "number_of_bids": 76,
+    "pokemon_id": 126,
+    "pokemon_name": "magmar",
+    "starting_bid": 513266,
+    "winning_bid": 1461616
+  },
+  {
+    "auction_created_at": "2026-12-06 05:21:21",
+    "number_of_bids": 175,
+    "pokemon_id": 81,
+    "pokemon_name": "magnemite",
+    "starting_bid": 865812,
+    "winning_bid": 5623504
+  },
+  {
+    "auction_created_at": "2026-12-08 04:48:55",
+    "number_of_bids": 113,
+    "pokemon_id": 82,
+    "pokemon_name": "magneton",
+    "starting_bid": 807831,
+    "winning_bid": 5452864
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:14",
+    "number_of_bids": 55,
+    "pokemon_id": 52,
+    "pokemon_name": "meowth",
+    "starting_bid": 455621,
+    "winning_bid": 1366864
+  },
+  {
+    "auction_created_at": "2026-12-07 03:54:57",
+    "number_of_bids": 153,
+    "pokemon_id": 11,
+    "pokemon_name": "metapod",
+    "starting_bid": 332979,
+    "winning_bid": 1498408
+  },
+  {
+    "auction_created_at": "2026-12-07 04:07:59",
+    "number_of_bids": 197,
+    "pokemon_id": 89,
+    "pokemon_name": "muk",
+    "starting_bid": 344507,
+    "winning_bid": 1744072
+  },
+  {
+    "auction_created_at": "2026-12-10 07:56:47",
+    "number_of_bids": 159,
+    "pokemon_id": 34,
+    "pokemon_name": "nidoking",
+    "starting_bid": 99633,
+    "winning_bid": 298900
+  },
+  {
+    "auction_created_at": "2026-12-07 14:28:32",
+    "number_of_bids": 171,
+    "pokemon_id": 31,
+    "pokemon_name": "nidoqueen",
+    "starting_bid": 309518,
+    "winning_bid": 1044628
+  },
+  {
+    "auction_created_at": "2026-12-09 15:27:39",
+    "number_of_bids": 72,
+    "pokemon_id": 29,
+    "pokemon_name": "nidoran-f",
+    "starting_bid": 173546,
+    "winning_bid": 260320
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:13",
+    "number_of_bids": 157,
+    "pokemon_id": 30,
+    "pokemon_name": "nidorina",
+    "starting_bid": 25214,
+    "winning_bid": 817936
+  },
+  {
+    "auction_created_at": "2026-12-08 04:52:56",
+    "number_of_bids": 85,
+    "pokemon_id": 33,
+    "pokemon_name": "nidorino",
+    "starting_bid": 194859,
+    "winning_bid": 876868
+  },
+  {
+    "auction_created_at": "2026-12-06 03:41:03",
+    "number_of_bids": 183,
+    "pokemon_id": 43,
+    "pokemon_name": "oddish",
+    "starting_bid": 984196,
+    "winning_bid": 984196
+  },
+  {
+    "auction_created_at": "2026-12-06 04:56:50",
+    "number_of_bids": 188,
+    "pokemon_id": 46,
+    "pokemon_name": "paras",
+    "starting_bid": 878233,
+    "winning_bid": 2964040
+  },
+  {
+    "auction_created_at": "2026-12-07 04:26:59",
+    "number_of_bids": 152,
+    "pokemon_id": 47,
+    "pokemon_name": "parasect",
+    "starting_bid": 942116,
+    "winning_bid": 2864968
+  },
+  {
+    "auction_created_at": "2026-12-07 04:24:21",
+    "number_of_bids": 107,
+    "pokemon_id": 53,
+    "pokemon_name": "persian",
+    "starting_bid": 506741,
+    "winning_bid": 1520224
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:09",
+    "number_of_bids": 139,
+    "pokemon_id": 17,
+    "pokemon_name": "pidgeotto",
+    "starting_bid": 895802,
+    "winning_bid": 2869828
+  },
+  {
+    "auction_created_at": "2026-12-07 03:54:56",
+    "number_of_bids": 113,
+    "pokemon_id": 16,
+    "pokemon_name": "pidgey",
+    "starting_bid": 805675,
+    "winning_bid": 3625540
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:07",
+    "number_of_bids": 73,
+    "pokemon_id": 25,
+    "pokemon_name": "pikachu",
+    "starting_bid": 57787,
+    "winning_bid": 292552
+  },
+  {
+    "auction_created_at": "2026-12-08 04:48:54",
+    "number_of_bids": 208,
+    "pokemon_id": 60,
+    "pokemon_name": "poliwag",
+    "starting_bid": 641678,
+    "winning_bid": 205536040
+  },
+  {
+    "auction_created_at": "2026-12-06 05:21:20",
+    "number_of_bids": 66,
+    "pokemon_id": 61,
+    "pokemon_name": "poliwhirl",
+    "starting_bid": 100916,
+    "winning_bid": 100916
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:14",
+    "number_of_bids": 95,
+    "pokemon_id": 62,
+    "pokemon_name": "poliwrath",
+    "starting_bid": 149227,
+    "winning_bid": 1815208
+  },
+  {
+    "auction_created_at": "2026-12-06 03:41:03",
+    "number_of_bids": 102,
+    "pokemon_id": 137,
+    "pokemon_name": "porygon",
+    "starting_bid": 524796,
+    "winning_bid": 4483348
+  },
+  {
+    "auction_created_at": "2026-12-06 03:41:03",
+    "number_of_bids": 238,
+    "pokemon_id": 54,
+    "pokemon_name": "psyduck",
+    "starting_bid": 274910,
+    "winning_bid": 5642944
+  },
+  {
+    "auction_created_at": "2026-12-08 04:48:56",
+    "number_of_bids": 186,
+    "pokemon_id": 26,
+    "pokemon_name": "raichu",
+    "starting_bid": 217877,
+    "winning_bid": 1276936
+  },
+  {
+    "auction_created_at": "2026-12-06 01:11:48",
+    "number_of_bids": 206,
+    "pokemon_id": 78,
+    "pokemon_name": "rapidash",
+    "starting_bid": 138546,
+    "winning_bid": 5399296
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:12",
+    "number_of_bids": 187,
+    "pokemon_id": 20,
+    "pokemon_name": "raticate",
+    "starting_bid": 72222,
+    "winning_bid": 365632
+  },
+  {
+    "auction_created_at": "2026-12-07 03:54:55",
+    "number_of_bids": 185,
+    "pokemon_id": 112,
+    "pokemon_name": "rhydon",
+    "starting_bid": 640962,
+    "winning_bid": 2598856
+  },
+  {
+    "auction_created_at": "2026-12-06 04:56:52",
+    "number_of_bids": 162,
+    "pokemon_id": 111,
+    "pokemon_name": "rhyhorn",
+    "starting_bid": 766905,
+    "winning_bid": 8405188
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:15",
+    "number_of_bids": 138,
+    "pokemon_id": 27,
+    "pokemon_name": "sandshrew",
+    "starting_bid": 493247,
+    "winning_bid": 11236804
+  },
+  {
+    "auction_created_at": "2026-12-07 04:27:00",
+    "number_of_bids": 91,
+    "pokemon_id": 117,
+    "pokemon_name": "seadra",
+    "starting_bid": 55835,
+    "winning_bid": 954016
+  },
+  {
+    "auction_created_at": "2026-12-07 04:07:58",
+    "number_of_bids": 77,
+    "pokemon_id": 90,
+    "pokemon_name": "shellder",
+    "starting_bid": 939777,
+    "winning_bid": 2819332
+  },
+  {
+    "auction_created_at": "2026-12-06 04:56:53",
+    "number_of_bids": 95,
+    "pokemon_id": 79,
+    "pokemon_name": "slowpoke",
+    "starting_bid": 147696,
+    "winning_bid": 147696
+  },
+  {
+    "auction_created_at": "2026-12-09 09:37:59",
+    "number_of_bids": 141,
+    "pokemon_id": 7,
+    "pokemon_name": "squirtle",
+    "starting_bid": 663051,
+    "winning_bid": 2983732
+  },
+  {
+    "auction_created_at": "2026-12-07 04:07:59",
+    "number_of_bids": 108,
+    "pokemon_id": 121,
+    "pokemon_name": "starmie",
+    "starting_bid": 908632,
+    "winning_bid": 908632
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:13",
+    "number_of_bids": 97,
+    "pokemon_id": 120,
+    "pokemon_name": "staryu",
+    "starting_bid": 590593,
+    "winning_bid": 1771780
+  },
+  {
+    "auction_created_at": "2026-12-06 01:38:43",
+    "number_of_bids": 135,
+    "pokemon_id": 114,
+    "pokemon_name": "tangela",
+    "starting_bid": 346487,
+    "winning_bid": 2497552
+  },
+  {
+    "auction_created_at": "2026-12-10 00:51:20",
+    "number_of_bids": 88,
+    "pokemon_id": 72,
+    "pokemon_name": "tentacool",
+    "starting_bid": 49983,
+    "winning_bid": 1138696
+  },
+  {
+    "auction_created_at": "2026-12-06 03:20:18",
+    "number_of_bids": 283,
+    "pokemon_id": 73,
+    "pokemon_name": "tentacruel",
+    "starting_bid": 573804,
+    "winning_bid": 2757400
+  },
+  {
+    "auction_created_at": "2026-12-08 04:48:51",
+    "number_of_bids": 159,
+    "pokemon_id": 49,
+    "pokemon_name": "venomoth",
+    "starting_bid": 588724,
+    "winning_bid": 588724
+  },
+  {
+    "auction_created_at": "2026-12-10 07:56:45",
+    "number_of_bids": 51,
+    "pokemon_id": 48,
+    "pokemon_name": "venonat",
+    "starting_bid": 937220,
+    "winning_bid": 937220
+  },
+  {
+    "auction_created_at": "2026-12-06 04:56:53",
+    "number_of_bids": 180,
+    "pokemon_id": 3,
+    "pokemon_name": "venusaur",
+    "starting_bid": 735994,
+    "winning_bid": 1397248
+  },
+  {
+    "auction_created_at": "2026-12-08 04:48:51",
+    "number_of_bids": 77,
+    "pokemon_id": 71,
+    "pokemon_name": "victreebel",
+    "starting_bid": 980101,
+    "winning_bid": 2940304
+  },
+  {
+    "auction_created_at": "2026-12-07 04:24:16",
+    "number_of_bids": 60,
+    "pokemon_id": 100,
+    "pokemon_name": "voltorb",
+    "starting_bid": 365556,
+    "winning_bid": 520504
+  },
+  {
+    "auction_created_at": "2026-12-10 00:51:15",
+    "number_of_bids": 76,
+    "pokemon_id": 37,
+    "pokemon_name": "vulpix",
+    "starting_bid": 528166,
+    "winning_bid": 1188376
+  },
+  {
+    "auction_created_at": "2026-12-06 19:20:13",
+    "number_of_bids": 84,
+    "pokemon_id": 40,
+    "pokemon_name": "wigglytuff",
+    "starting_bid": 93960,
+    "winning_bid": 93960
+  }
+]

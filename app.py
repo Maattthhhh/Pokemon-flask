@@ -1,16 +1,16 @@
 import os
-import re
 import requests
 import random
 from bs4 import BeautifulSoup as soup
 from flask import Flask, render_template, send_from_directory, jsonify, request
 import sqlite3
-import json
 from dotenv import load_dotenv
 from pathlib import Path
 from contextlib import closing
 from flask_cors import CORS
 from datetime import datetime, timezone
+import json
+import re
 
 DJANGO_API_URL = "http://127.0.0.1:8000/api/tasks/"
 iss_db = Path(__file__).resolve().parent.parent / "tracking-iss-flask" / "iss_history.db"
@@ -406,6 +406,8 @@ def get_pokemon():
 
         for ability in ash['abilities']:
             abilities.append(ability['ability']['name'])
+            height = ash['height'] / 10
+            weight = ash['weight'] / 10
     else:
         return jsonify(cleaned_text="Pokemon not found!")
 
@@ -440,13 +442,15 @@ def get_pokemon():
         conn = sqlite3.connect('pokemon.db')
         conn.execute("""
             INSERT OR REPLACE INTO pokemon
-            (id, name, abilities, description)
-            VALUES (?, ?, ?, ?)
+            (id, name, abilities, description, height_m, weight_kg)
+            VALUES (?, ?, ?, ?, ?, ?)
         """, (
             ash['id'],
             ash['name'],
             json.dumps(abilities),
-            cleaned_text
+            cleaned_text,
+            height,
+            weight
         ))
         conn.commit()
         conn.close()
@@ -523,7 +527,6 @@ def get_pokemon_records():
         })
     return jsonify(pokemon_records)
 
-
 @app.route('/get_pokemon_story')
 def get_pokemon_story():
     pokemon_id = request.args.get('pokemon_id', type=int)
@@ -542,7 +545,6 @@ def get_pokemon_story():
             final_yen_bid=story['final_yen_bid'],
             story=story['story']
         )
-
     return jsonify(story=None)
 
 @app.route('/auction')
@@ -556,7 +558,6 @@ def serve_static(filename):
 def generate_auction_story(pokemon_id):
     if not gemini_key:
         return jsonify({"error": "GEMINI_API_KEY missing"}), 500
-
     # 1. Grab Pokémon + ISS + Wikipedia data from pokemon.db / issdb
     with closing(sqlite3.connect('pokemon.db')) as conn:
         conn.row_factory = sqlite3.Row
@@ -614,12 +615,12 @@ def generate_auction_story(pokemon_id):
         })
 
     prompt = f"""
-    You are an unhinged, overly dramatic black-market orbital Pokémon auctioneer.
+    You are an unhinged, overly paranoid black-market orbital Pokémon auctioneer.
 
     Write a bizarre 2-3 paragraph story explaining WHY the final auction bid landed
     on ¥{final_yen_bid:,} JPY.
 
-    Weave ALL of these real facts together into a ridiculous conspiracy/incident:
+    Weave ALL of these real facts together into an eerie conspiracy/incident:
     - Pokémon: {poke_iss['name'].title()}
     - Abilities: {poke_iss['abilities']}
     - Pokédex Lore: {poke_iss['description']}
@@ -645,7 +646,7 @@ def generate_auction_story(pokemon_id):
     - Treat all geographical and environmental information as story context,
     not financial data.
 
-    Analyze whether ¥{final_yen_bid:,} was a steal, an overpay, or an international crisis.
+    Analyze whether ¥{final_yen_bid:,} was a steal, an overpay, or a money laundering scheme.
 
     Be funny, specific, bizarre, and theatrical.
     """
@@ -663,7 +664,6 @@ def generate_auction_story(pokemon_id):
             json=payload,
             timeout=(15, 180)
         )
-
     except requests.exceptions.Timeout:
         return jsonify({
             "error": "Gemini took too long to respond. Please try again later."
